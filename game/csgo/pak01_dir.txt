@@ -89263,7 +89263,7 @@ panorama/scripts/tooltips/tooltip_stat_season_rank.vjs_c CRC:0083411dea size:104
 panorama/scripts/tooltips/tooltip_stat_season_rank.vts_c CRC:008459012c size:3758
 panorama/scripts/tooltips/tooltip_title_progressbar.vts_c CRC:0043430016 size:5038
 panorama/scripts/tournaments/predictions_bracket_stage.vts_c CRC:008c864098 size:54638
-panorama/scripts/tournaments/predictions_group_stage.vts_c CRC:009b451b06 size:61310
+panorama/scripts/tournaments/predictions_group_stage.vts_c CRC:00cf40811a size:63326
 panorama/scripts/tournaments/predictions_timer.vts_c CRC:00a327bf33 size:6894
 panorama/scripts/util_gamemodeflags.vts_c CRC:00dab1bb11 size:5182
 panorama/scripts/vanity_pet_info.vts_c CRC:007bb75aa3 size:31374
@@ -92552,7 +92552,7 @@ resource/csgo_norwegian.txt CRC:0098071b12 size:5135499
 resource/csgo_polish.txt CRC:00b2fdff0b size:5546600
 resource/csgo_portuguese.txt CRC:00b9e41cd7 size:5269392
 resource/csgo_romanian.txt CRC:00c63c75b8 size:5490345
-resource/csgo_russian.txt CRC:0047a8c4c6 size:6833699
+resource/csgo_russian.txt CRC:00ccf5afda size:6833638
 resource/csgo_schinese.txt CRC:003f6ecddb size:4944578
 resource/csgo_schinese_pw.txt CRC:0083fe268a size:15645
 resource/csgo_spanish.txt CRC:001209aadd size:5377954

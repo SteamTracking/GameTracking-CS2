@@ -286,7 +286,6 @@
 		"cq_buffer_bloat_msecs_max" "64"
 
 		"cl_interp_ag2_for_non_ag2_entities"	"0"
-		"cl_interp_parallel"			"1"
 
 		"r_skip_precache_validation_check" "1"
 

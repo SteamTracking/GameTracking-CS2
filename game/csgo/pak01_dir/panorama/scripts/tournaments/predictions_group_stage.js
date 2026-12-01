@@ -106,6 +106,31 @@ var PredictionsGroup;
         }
         _FillWithEmptyTeams(elParent, nActualTeams);
     }
+    function _GetValidTeamIds(oPageData) {
+        let nTeams = PredictionsAPI.GetGroupTeamsCount(oPageData.tournamentId, oPageData.groupId);
+        let aValidTeamIds = [];
+        for (let i = 0; i < nTeams; ++i) {
+            let teamId = PredictionsAPI.GetGroupTeamIDByIndex(oPageData.tournamentId, oPageData.groupId, i);
+            if (teamId !== 0 && teamId && !PredictionsAPI.GetFakeItemIDToRepresentTeamID(oPageData.tournamentId, teamId))
+                teamId = 0;
+            if (teamId !== 0 && teamId) {
+                aValidTeamIds.push(teamId);
+            }
+        }
+        return aValidTeamIds;
+    }
+    function _ClearInvalidPicks(oPageData) {
+        let aValidTeamIds = _GetValidTeamIds(oPageData);
+        if (aValidTeamIds.length === 0) {
+            return;
+        }
+        _GetLocalSetPicks(oPageData).forEach(pick => {
+            if (!aValidTeamIds.includes(pick.teamId)) {
+                let elTarget = oPageData.panel.FindChildInLayoutFile(_m_targetNamePrefix + pick.groupIndex);
+                _UpdateDropTarget(elTarget, null);
+            }
+        });
+    }
     function _ShowHideTeamTooltip(elPanel, tooltipLocIdOverride = '') {
         elPanel.SetPanelEvent('onmouseover', () => {
             if (!elPanel.Data().teamId)
@@ -213,6 +238,7 @@ var PredictionsGroup;
         if (!_m_foundTarget && !elDragImage.Data().isSource) {
             let elOldTarget = _GetLocalPickPanel(elDragImage.Data().teamId);
             _UpdateDropTarget(elOldTarget, null);
+            _ClearInvalidPicks(PopupMajorHub.GetActivePageData());
             _UpdateDragSourceTeams(PopupMajorHub.GetActivePageData());
         }
         _m_foundTarget = false;
@@ -291,6 +317,7 @@ var PredictionsGroup;
             }
         }
         _UpdateDropTarget(elTarget, elDragImage.Data().teamId);
+        _ClearInvalidPicks(PopupMajorHub.GetActivePageData());
         _UpdateDragSourceTeams(PopupMajorHub.GetActivePageData());
         $.DispatchEvent('CSGOPlaySoundEffect', 'UIPanorama.inventory_item_putdown', 'MOUSE');
         _m_foundTarget = true;
@@ -318,13 +345,9 @@ var PredictionsGroup;
     }
     function _FillOutPicksRandom() {
         let oPageData = PopupMajorHub.GetActivePageData();
+        _ClearInvalidPicks(oPageData);
         let aLocalPicks = _GetLocalSetPicks(oPageData, true);
-        let aTeams = [];
-        let nTeams = PredictionsAPI.GetGroupTeamsCount(oPageData.tournamentId, oPageData.groupId);
-        for (let i = 0; i < nTeams; ++i) {
-            aTeams.push(PredictionsAPI.GetGroupTeamIDByIndex(oPageData.tournamentId, oPageData.groupId, i));
-            aTeams = aTeams.filter(value => value !== 0);
-        }
+        let aTeams = _GetValidTeamIds(oPageData);
         if (aTeams.length === 0) {
             return;
         }

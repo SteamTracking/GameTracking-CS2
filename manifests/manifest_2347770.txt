@@ -1,16 +1,16 @@
 Content Manifest for Depot 2347770 
 
-Manifest ID / date     : 5924479096069937098 / 11/23/2026 22:50:55 
+Manifest ID / date     : 1194238290806285559 / 11/30/2026 23:44:39 
 Total number of files  : 3035 
-Total number of chunks : 67672 
-Total bytes on disk    : 68011002523 
-Total bytes compressed : 58174828512 
+Total number of chunks : 67662 
+Total bytes on disk    : 67993477813 
+Total bytes compressed : 58168360208 
 
 
           Size Chunks File SHA                                 Flags Name
-            10      1 06002bfe3e073a73ba60905ba601abf8a96a7fde     0 game\bin\built_from_cl.txt
-         10347      1 46b51121159722a23a4ec7a8ab9308403812690e     0 game\bin\win64\csgo.signatures
-          8666      1 4d5af62644f8a77b4c449151715c78d87f30dd1e     0 game\bin\win64\vpk.signatures
+            10      1 db66e367c7ebe3de0e108a2cb3e2f064f1138fa6     0 game\bin\built_from_cl.txt
+         10347      1 e5c4b4d4d27bca591116f002fdb3455b1457825e     0 game\bin\win64\csgo.signatures
+          8666      1 22c7d08ceda6f324081b436e4c653fbe0d8f17eb     0 game\bin\win64\vpk.signatures
          51357      1 0f5112698b482f8c1190c89192a4c0c8b0e50198     0 game\core\cfg\sfm_default_animation_groups.vcfg
           2270      1 ab4e0ee92367ba6d28a89dae8f6000631ffdb641     0 game\core\cfg\user_keys_default.vcfg
           2474      1 c4ff2f85048812f02c2403b0675208acfc00c7b0     0 game\core\gameinfo.gi
@@ -2268,7 +2268,7 @@ Total bytes compressed : 58174828512
            370      1 939da70bcf7e473bb4229d4d36c17b061720ae54     0 game\csgo\cfg\server_default.cfg
           1232      1 633ce9cb2ec968464cc7a2e90f69be8d21088dc2     0 game\csgo\cfg\user_keys_default.vcfg
           1451      1 616451a128baeef2a0eff05a7c8dd8f86a2a86ae     0 game\csgo\cfg\user_keys_dev_default.vcfg
-         26610      1 4add6d08ee74b9702e72769e0d93f24e8baf745a     0 game\csgo\gameinfo.gi
+         26580      1 020ad048e0f572b7feb6b1a3c85c4f729f57f641     0 game\csgo\gameinfo.gi
            518      1 d66b006507e271e65d6034055a138b044e502aa0     0 game\csgo\gameinfo_branchspecific.gi
      179210556    171 9681d1eb203406371ac4e866838f49289044cd2b     0 game\csgo\maps\ar_baggage.vpk
      399956249    505 670b42779e201625b30fbceb44c684d107e83928     0 game\csgo\maps\ar_baggage_vanity.vpk
@@ -2559,7 +2559,7 @@ Total bytes compressed : 58174828512
      109389794    110 764a34ff56a2073c022a1f9f7f5116bdce893632     0 game\csgo\pak01_155.vpk
      101851868     98 c191a1f7baa7a99db8a501b970517d2eddd06380     0 game\csgo\pak01_156.vpk
      116354463    115 ee37540e2e8594c9ee2c221609a4f4476c775f22     0 game\csgo\pak01_157.vpk
-     103986280    105 3bfd27ed565eca9a4f682d27187e74c904ecb0f3     0 game\csgo\pak01_158.vpk
+     101096008    104 f2173a4c17c0a4b267cfe9753132b0b30287d8da     0 game\csgo\pak01_158.vpk
      104799827    102 0120727d7c0f8ae3314e29a5900636320972bdce     0 game\csgo\pak01_159.vpk
      100364267    105 1b5169a9e7c4ab7adfe11ebc8173718529aef7de     0 game\csgo\pak01_160.vpk
      120280333    124 e8af2771b5876f586c9d54724fcfaf63ac3a2ced     0 game\csgo\pak01_161.vpk
@@ -2793,7 +2793,7 @@ Total bytes compressed : 58174828512
      102449054    100 5e0aafcb5f397646f64a7071f306ff376ab60a80     0 game\csgo\pak01_389.vpk
      104149994    105 9c18fea9e0f5ef55f86035326647f3a3fad6758b     0 game\csgo\pak01_390.vpk
       77171549     78 61a87af0b223874644968fdcad841d6203427cc8     0 game\csgo\pak01_391.vpk
-      95907961    103 f430fdbe660f00a8f9710976a8c9f3aa0ce8e933     0 game\csgo\pak01_392.vpk
+      99686704    107 9bab8a56fcf45cb98d93742b7182022fe6713370     0 game\csgo\pak01_392.vpk
      104962542    101 3d20bf55014c3acff1200bb1a7150cb2a3b3d085     0 game\csgo\pak01_393.vpk
      102139268    104 c1b20960a58d7783b76c1a00222513ad1c4846f2     0 game\csgo\pak01_394.vpk
       99656466     96 6011d3222e54301698356ba0418d4d284e7e5038     0 game\csgo\pak01_395.vpk
@@ -2947,8 +2947,8 @@ Total bytes compressed : 58174828512
      103804122    118 2bbcdde49aff901405eba4601e76e7595e4a161a     0 game\csgo\pak01_543.vpk
      104447027    102 10e118f902b764b0f93125aa807a3b4eab72bf4c     0 game\csgo\pak01_544.vpk
       99637610     99 0b8da850de8cef52fb27503006ccba4b43810704     0 game\csgo\pak01_545.vpk
-      41630484     45 3e635017490fc92546546265692aaab0a2b27c87     0 game\csgo\pak01_546.vpk
-       8182662      8 917c93fdcc5aaeeafb4172bc3b1dafa648d619e7     0 game\csgo\pak01_dir.vpk
+      23217781     24 35954507d81614ee7462c7b8e49448e3af318fe6     0 game\csgo\pak01_546.vpk
+       8182214      8 052c8fa9c7a6739be0905f0d044e56d2bbdf9634     0 game\csgo\pak01_dir.vpk
          11893      1 d2f5c237fcac89835ab901bf3cc83850c71d9b46     0 game\csgo\panorama\fonts\fonts.conf
         107848      1 90edfc11fa568cd0fb5b9d6e6d369dddadfdb8c4     0 game\csgo\panorama\fonts\notomono-regular.ttf
         310556      1 84e39ddc72cd1d2ac4be132d235979f10f916c2b     0 game\csgo\panorama\fonts\notosans-bold.ttf
@@ -3039,7 +3039,7 @@ Total bytes compressed : 58174828512
      104925248    106 c815915131a6dedcd6ce0c03f045177787214c11     0 game\csgo\shaders_vulkan_005.vpk
          11266      1 fd9c7c8ac2129d1c231685e04792de53118fb066     0 game\csgo\shaders_vulkan_006.vpk
          51180      1 e5ed47818be81b1f7958844965ea96ed09c35632     0 game\csgo\shaders_vulkan_dir.vpk
-           190      1 42c69505a47b231ed20a6158f52e9be531029e2d     0 game\csgo\steam.inf
+           190      1 d7f8e6c13ba68588c19d99f539e333d239cac780     0 game\csgo\steam.inf
            209      1 cb2eaab8dbda9f075491a5410326356e127f60ec     0 game\csgo_lv\gameinfo.gi
            135      1 7769174b103a021d6390cb2a31b758dbfff04639     0 game\csgo_lv\gameinfo_branchspecific.gi
         473822      1 f5ca24bf12b20fee2ffb5d8bbc465ba8805d8abe     0 game\thirdpartylegalnotices.txt

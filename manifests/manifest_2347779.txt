@@ -1,10 +1,10 @@
 Content Manifest for Depot 2347779 
 
-Manifest ID / date     : 922971742827464335 / 11/23/2026 22:51:44 
+Manifest ID / date     : 8884503115715796549 / 11/30/2026 23:45:32 
 Total number of files  : 910 
 Total number of chunks : 2526 
 Total bytes on disk    : 2111100736 
-Total bytes compressed : 576658944 
+Total bytes compressed : 576658960 
 
 
           Size Chunks File SHA                                 Flags Name
@@ -639,7 +639,7 @@ Total bytes compressed : 576658944
        5703320      6 bc4e67c9a67184b47680d6ce96f2db6ebde71ce0     0 game\bin\win64\assetsystem.dll
        1529856      2 45e7d0873608e5424312fa289a270f2faacfe8fa     0 game\bin\win64\bc7e.dll
         396952      1 88ebebb4e0b032dfe12548c2a132ad8a753e3e96     0 game\bin\win64\cs2_build_econ_items_workshop.exe
-         13866      1 63170c34673f216c559f831edd3fc0c6affbd2af     0 game\bin\win64\csgo.signatures
+         13866      1 21bc1ea5695c0714613ae319eb2efd99c9a2de4a     0 game\bin\win64\csgo.signatures
        1271448      2 131b76abd1714fd81f6f75f3f5833164dc9244ca     0 game\bin\win64\csgocfg.exe
       15683224     15 a1406923578ba7036ba9053c631473a6fa113bea     0 game\bin\win64\cs_mdl_import.exe
        1195672      2 48b69d94dfcfbf105e65ce9c5be30e0f87cecd3b     0 game\bin\win64\dmxconvert.exe
@@ -722,7 +722,7 @@ Total bytes compressed : 576658944
         133435      1 5c5acf7bffba281b1fb2de939a6953c385e26ac3     0 game\csgo\lighting\postprocessing\editor\toolsscene_default.vpost_c
           3823      1 aaa9517703492629cade78571c39f5fdc2c417e3     0 game\csgo\models_gamedata.fgd
           1559      1 ccef3c777e99029f1956e3ad23a718a99fd36d14     0 game\csgo\postprocessing.fgd
-      53687624     52 c77db2e3799823416026f225f76a38c249224253     0 game\csgo\readonly_tools_asset_info.bin
+      53687624     52 4271c9b7f935a6bc0e7724ee0039520c473fece6     0 game\csgo\readonly_tools_asset_info.bin
           3009      1 8374c54025aad8c3d4a72b5f7f198d99951b7844     0 game\csgo\tools\cs2_icon_gen\icon_camera.png
           2390      1 436ef3b91600906f462a33b9973b3f0955ddf1d6     0 game\csgo\tools\cs2_icon_gen\icon_item.png
           2566      1 d78fd6c17e836a35c1cff4b375de7928ea5aea40     0 game\csgo\tools\cs2_icon_gen\icon_light_fill.png
