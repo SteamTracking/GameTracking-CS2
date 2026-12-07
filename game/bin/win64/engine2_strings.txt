@@ -4371,6 +4371,7 @@ Disable vprof
 Disabling user config reading/writing due to -playtest\n
 Disallowed variable name: %s
 DiscardMouseFocusClick
+Discarding %d buffered out of sequence voice packets from %llu\n
 Discarding pending request '%s, %u'\n
 Discarding queued request '%s, %u'\n
 Disconnect client '%s' from server: %s\n

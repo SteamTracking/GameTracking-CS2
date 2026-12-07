@@ -1,10 +1,10 @@
 Content Manifest for Depot 2347773 
 
-Manifest ID / date     : 4380993310429599899 / 11/23/2026 22:51:30 
+Manifest ID / date     : 3928186611856118819 / 12/07/2026 21:57:17 
 Total number of files  : 81 
 Total number of chunks : 1889 
-Total bytes on disk    : 1952943590 
-Total bytes compressed : 1247314928 
+Total bytes on disk    : 1952944166 
+Total bytes compressed : 1247314832 
 
 
           Size Chunks File SHA                                 Flags Name
@@ -16,7 +16,7 @@ Total bytes compressed : 1247314928
         129496      1 4895da33d08a56dfb48daa79a3bcee9f9c361649     0 game\bin\linuxsteamrt64\libavresample.so.4
         712672      1 451e7c11727fefe58f2cca8fc0e0cd0bc562f43e     0 game\bin\linuxsteamrt64\libavutil.so.56
        1596148      2 b96dfdf2fe9a36436fd4f04ca78e292982ea15b1     0 game\bin\linuxsteamrt64\libcairo.so
-      11044608     11 bd9156f764d48f77908e0ad2d24ec3087c6329b5     0 game\bin\linuxsteamrt64\libengine2.so
+      11044736     11 b331c20afbb1c85b801cbbeda6b03a57e1afb907     0 game\bin\linuxsteamrt64\libengine2.so
        3108744      3 b66fbdcc12b01ba9248a40996f2206a69db4f16d     0 game\bin\linuxsteamrt64\libfilesystem_stdio.so
        1304272      2 0af1352041c54e16129773dc8d038872f9f839be     0 game\bin\linuxsteamrt64\libfontconfig.so.1
        3930056      4 0b64e7c4eab1a6313867cb39c0fafbeb026aac7f     0 game\bin\linuxsteamrt64\libfreetype.so.6
@@ -38,7 +38,7 @@ Total bytes compressed : 1247314928
        3679424      4 1337e8fc95969c88eb5a103a115fbbbf54a35516     0 game\bin\linuxsteamrt64\librendersystemempty.so
        9199516     10 f69900b5aaab74ec503fbb96cef57e50f686e501     0 game\bin\linuxsteamrt64\librendersystemvulkan.so
         800200      1 1c71493a8d9db0cdda1380f1bbbf50e1654df060     0 game\bin\linuxsteamrt64\libresourcesystem.so
-       3936472      4 fc12edb6868111ad4f17b21128cff72ffc17550e     0 game\bin\linuxsteamrt64\libscenefilecache.so
+       3936600      4 e748fcb1764ab1fc887d66b671c518b0375e7a70     0 game\bin\linuxsteamrt64\libscenefilecache.so
       10777468     11 b3b5b79f5f3ab90a01c20f4d4ff2ce4158965c7b     0 game\bin\linuxsteamrt64\libscenesystem.so
         713948      1 094bc32942d7cdeaef80c71fd7a4e22da387748a     0 game\bin\linuxsteamrt64\libschemasystem.so
        3229400      4 0558f1091e79b187e42491955cf362112598cff5     0 game\bin\linuxsteamrt64\libSDL3.so.0
@@ -66,10 +66,10 @@ Total bytes compressed : 1247314928
        1296400      2 edc5a944de39c30ed936dbaae11d6415e3ca20ea     0 game\bin\linuxsteamrt64\libvscript.so
        4561380      5 c420f72ee7ba3f42da580e1043efbc718eaa2ed1     0 game\bin\linuxsteamrt64\libworldrenderer.so
           3822      1 956919b920713ce452f46c20cf8643674f7543f7     0 game\cs2.sh
-      73966968     71 87edc47621d77c6954ed0482b730575f6df3894b     0 game\csgo\bin\linuxsteamrt64\libclient.so
+      73967288     71 47db856bddc686664383aa454ec30cc76c32e5ab     0 game\csgo\bin\linuxsteamrt64\libclient.so
        3176892      4 4c2b2e8ebf03fd2f0e09f10e49d8365df26ffb46     0 game\csgo\bin\linuxsteamrt64\libhost.so
        3764196      4 8fe046fdaf73267906b3fcb8dee737722c49c582     0 game\csgo\bin\linuxsteamrt64\libmatchmaking.so
-      41630264     40 4891c496ba2dc1119db10fa7e3f99beec8fe378f     0 game\csgo\bin\linuxsteamrt64\libserver.so
+      41630264     40 ae225a64650bd2f328311e11bf961b8a0aaa44fa     0 game\csgo\bin\linuxsteamrt64\libserver.so
      105039795    103 c0a2726c8c1c73762f578a7d2e91a95f58678a98     0 game\csgo_community_addons\de_debris\de_debris_000.vpk
      107269718    105 a9a2829dbecedc64146410548e6cab7dc749c14c     0 game\csgo_community_addons\de_debris\de_debris_001.vpk
      106054491    102 bcdcf8908307380cbe3e9b17a66c50af6775eaf7     0 game\csgo_community_addons\de_debris\de_debris_002.vpk

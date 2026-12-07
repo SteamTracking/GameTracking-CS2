@@ -21,7 +21,7 @@
 			"sounds/music/noisestorm_01/roundmvpanthem_02.vsnd",
 		]
 		vsnd_selection_type = "random"
-		vsnd_duration = 6.735011
+		vsnd_duration = 8.641973
 	}
 	Music.Selection.noisestorm_01 = 
 	{
@@ -306,7 +306,7 @@
 		syncpoints_01 = [ 0.0 ]
 		syncpoints_02 = [ 0.0 ]
 		syncpoints_03 = [ 0.0 ]
-		vsnd_duration = 6.735011
+		vsnd_duration = 8.641973
 	}
 	Music.LostRound.noisestorm_01 = 
 	{
@@ -385,7 +385,7 @@
 			"sounds/music/noisestorm_01/roundmvpanthem_02.vsnd",
 		]
 		vsnd_selection_type = "random"
-		vsnd_duration = 6.735011
+		vsnd_duration = 8.641973
 	}
 	Music.MatchStart.noisestorm_01 = 
 	{

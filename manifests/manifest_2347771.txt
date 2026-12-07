@@ -1,10 +1,10 @@
 Content Manifest for Depot 2347771 
 
-Manifest ID / date     : 319757798029483889 / 11/23/2026 22:51:25 
+Manifest ID / date     : 2136505413518053377 / 12/07/2026 21:57:06 
 Total number of files  : 130 
 Total number of chunks : 2571 
-Total bytes on disk    : 2630240423 
-Total bytes compressed : 1800781472 
+Total bytes on disk    : 2630240935 
+Total bytes compressed : 1800802912 
 
 
           Size Chunks File SHA                                 Flags Name
@@ -18,7 +18,7 @@ Total bytes compressed : 1800781472
        4346120      5 612e6f443d927330b9b8ac13cc4a2a6b959cee48     0 game\bin\win64\d3dcompiler_47.dll
        1558912      2 4ef5d229709e40f3f84e46c3a28341eadbd1a044     0 game\bin\win64\dbghelp.dll
       21996904     21 bc499749a83cd7cd52673ecaa1c74760a20ba714     0 game\bin\win64\embree3.dll
-       7457432      8 8dded4c2e079478837ce24512e9ea98a988345f8     0 game\bin\win64\engine2.dll
+       7457432      8 615e30c4b1021c68d8fb9f16ee519b78a14ec3d8     0 game\bin\win64\engine2.dll
        2260120      3 a5732f3634c09729429e6ffcbf9979a8db00fd0b     0 game\bin\win64\filesystem_stdio.dll
           2373      1 58812342d882cc4b5cb2469606929aa413e0ca16     0 game\bin\win64\foreign.signatures
        5736000      6 7d1f621599d315bbda1c7d2129b689a999a20bd8     0 game\bin\win64\gfsdk_aftermath_lib.x64.dll
@@ -70,9 +70,9 @@ Total bytes compressed : 1800781472
        4546200      5 67ed49a8589df029ba7eefe4173d310c86947cc4     0 game\bin\win64\rendersystemdx11.dll
        1774744      2 aabbb03083fba6f20e48ecd5d01ff79e9b855b74     0 game\bin\win64\rendersystemempty.dll
        6249624      7 b0cedac8a031bfa29b8b81e45efd631d4d118f2c     0 game\bin\win64\rendersystemvulkan.dll
-      56358040     54 39d0f85edcc200ecf3ee7d220105f011f133093f     0 game\bin\win64\resourcecompiler.dll
+      56358040     54 cc5e442cfed3dbcf774b094d4c8e7463aabbaf60     0 game\bin\win64\resourcecompiler.dll
         532632      1 de8b06c275fa3184aa58112b682f886b558ffb31     0 game\bin\win64\resourcesystem.dll
-       1297048      2 791800109b6b1d87754093677672c8e91aaab2f9     0 game\bin\win64\scenefilecache.dll
+       1297048      2 0d6a13766b6982eb3a693148b849c98fa1e475b7     0 game\bin\win64\scenefilecache.dll
        7094936      7 aba392190414122d2d23547544c76ff0357760c6     0 game\bin\win64\scenesystem.dll
         445592      1 110cfb62c84d470495fb501fb44d8d181143f153     0 game\bin\win64\schemasystem.dll
        2891928      3 2455bae3c453025d4d481afebdc517ac9e3f3659     0 game\bin\win64\SDL3.dll
@@ -110,10 +110,10 @@ Total bytes compressed : 1800781472
        3185298      4 10bea5cfe6883540880c748e9506a04ad11e53ca     0 game\core\shaders_pc_000.vpk
          25563      1 72204b8136ab7b8df21a52fb0b8b674f8c578b06     0 game\core\shaders_pc_dir.vpk
        1728360      2 4e48ff45949c7f3cd8fd8ab5b7514ae27f44e53a     0 game\csgo\bin\legacy\csgo_legacy_app.exe
-      39173272     38 618feb41a541b8b7e1f1ab82eff8d37397629b37     0 game\csgo\bin\win64\client.dll
+      39173784     38 0dc859e2be31f8831b2a6d27eae84a4f2a169a5b     0 game\csgo\bin\win64\client.dll
        1388184      2 3a8fefd07d668327019e6b1c368503560b520a71     0 game\csgo\bin\win64\host.dll
        1888920      2 8c92ab5b0546d2ca4923b01936342a2dac096501     0 game\csgo\bin\win64\matchmaking.dll
-      34572952     33 afe9c2a364641ac1867c84b37d3dbf18e86216f5     0 game\csgo\bin\win64\server.dll
+      34572952     33 35f3f8279e5acf814a4a19b3e7e545878eec30c8     0 game\csgo\bin\win64\server.dll
      107051403    109 db91bdd5d007829ee1970f003136b5e6b4a738eb     0 game\csgo\shaders_pc_000.vpk
      136077566    130 a61c09b08f0719d5018914765955ec26a3a664cf     0 game\csgo\shaders_pc_001.vpk
      207470863    198 db913f5529a3e3e1d400f2fff64165df420fcd70     0 game\csgo\shaders_pc_002.vpk

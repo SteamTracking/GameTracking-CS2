@@ -89089,7 +89089,7 @@ panorama/scripts/context_menus/context_menu_photo_viewer.vts_c CRC:0077c434a2 si
 panorama/scripts/context_menus/context_menu_playercard.vts_c CRC:0095eaf4e4 size:42990
 panorama/scripts/context_menus/context_menu_rewards.vjs_c CRC:00d67a0452 size:2442
 panorama/scripts/context_menus/context_menu_store_linked_items.vts_c CRC:00139893a0 size:4478
-panorama/scripts/context_menus/context_menu_vote.vjs_c CRC:008d5e6086 size:10078
+panorama/scripts/context_menus/context_menu_vote.vjs_c CRC:001e16a152 size:10128
 panorama/scripts/context_menus/context_menu_watchnotice_match_streams.vjs_c CRC:000c5ddfab size:6137
 panorama/scripts/controlslibrary.vts_c CRC:0045696a84 size:41198
 panorama/scripts/crafting.vts_c CRC:00973367d9 size:10078
@@ -92872,7 +92872,7 @@ soundevents/music/mordfustang_01/game_sounds_music.vsndevts_c CRC:006f35835e siz
 soundevents/music/neckdeep_01/game_sounds_music.vsndevts_c CRC:001059f303 size:4206
 soundevents/music/neckdeep_02/game_sounds_music.vsndevts_c CRC:00bdf64004 size:4359
 soundevents/music/newbeatfund_01/game_sounds_music.vsndevts_c CRC:0002c4d404 size:4053
-soundevents/music/noisestorm_01/game_sounds_music.vsndevts_c CRC:0096bc17e7 size:3847
+soundevents/music/noisestorm_01/game_sounds_music.vsndevts_c CRC:0064cc0096 size:3853
 soundevents/music/noisia_01/game_sounds_music.vsndevts_c CRC:0025e23fe7 size:4011
 soundevents/music/pegboardnerds_01/game_sounds_music.vsndevts_c CRC:00486bd0a9 size:3927
 soundevents/music/perfectworld_01/game_sounds_music.vsndevts_c CRC:0099d0a703 size:3846
@@ -95760,13 +95760,13 @@ sounds/music/noisestorm_01/deathcam.vsnd_c CRC:008500452f size:91078
 sounds/music/noisestorm_01/endofmatch.vsnd_c CRC:004dc86bd0 size:1463326
 sounds/music/noisestorm_01/lostround.vsnd_c CRC:0056af0ade size:118783
 sounds/music/noisestorm_01/mainmenu.vsnd_c CRC:003ba1fbd6 size:2897768
-sounds/music/noisestorm_01/roundmvpanthem_01.vsnd_c CRC:001a400e99 size:118270
-sounds/music/noisestorm_01/roundmvpanthem_02.vsnd_c CRC:0070a47532 size:119110
+sounds/music/noisestorm_01/roundmvpanthem_01.vsnd_c CRC:0012bf344f size:156239
+sounds/music/noisestorm_01/roundmvpanthem_02.vsnd_c CRC:00e5bbde3b size:158755
 sounds/music/noisestorm_01/roundtenseccount.vsnd_c CRC:00a0375a94 size:188145
 sounds/music/noisestorm_01/startaction_01.vsnd_c CRC:00fd8e2813 size:340181
 sounds/music/noisestorm_01/startofmatch.vsnd_c CRC:00d036c522 size:301138
 sounds/music/noisestorm_01/startround_01.vsnd_c CRC:00ec82534a size:182038
-sounds/music/noisestorm_01/wonround.vsnd_c CRC:003be32711 size:118261
+sounds/music/noisestorm_01/wonround.vsnd_c CRC:00348fcc6b size:156961
 sounds/music/noisia_01/bombplanted.vsnd_c CRC:0016d26e17 size:811223
 sounds/music/noisia_01/bombtenseccount.vsnd_c CRC:00eb26ad66 size:236111
 sounds/music/noisia_01/chooseteam.vsnd_c CRC:00e83057b0 size:470571

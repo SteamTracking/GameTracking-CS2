@@ -35,9 +35,9 @@ var ItemContextMenu = ( function (){
 
 	function GetKickTargets() 
 	{
-		var kickTargets = GameStateAPI.GetKickTargets();
-		return Object.keys( kickTargets ).map( function ( value ) { 
-			return { displayName: value, voteParam: kickTargets[value] };
+		                                                                                               
+		return GameStateAPI.GetKickTargets().map( function ( target ) { 
+			return { displayName: target.name, voteParam: target.slot };
 		});
 	}
 	function GetMapTargets() 
