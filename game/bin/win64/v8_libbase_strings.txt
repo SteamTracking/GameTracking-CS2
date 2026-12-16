@@ -82,7 +82,6 @@
 .?AVbad_array_new_length@stdext@@
 .?AVcodecvt_base@std@@
 .?AVexception@stdext@@
-.?AVinvalid_argument@std@@
 .?AVoverflow_error@std@@
 .?AVregex_error@std@@
 /lj,D

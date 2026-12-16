@@ -927,7 +927,6 @@ num_features=%d shaper_func=%p
 num_features=%d shaper_list=%p
 omjlomjvomjthangul_shaping_feature
 opcode syntax error
-out of memory
 p != NULL
 pango_context_get_font_map
 pango_context_get_language

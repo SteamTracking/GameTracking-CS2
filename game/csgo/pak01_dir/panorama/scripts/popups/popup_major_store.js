@@ -10,7 +10,6 @@
 /// <reference path="../generated/items_event_current_generated_store.ts" />
 /// <reference path="../popups/popup_acknowledge_item.ts" />
 /// <reference path="../itemtile_store.ts" />
-/// <reference path="../common/unique_random_number.ts"/>
 /// <reference path="../common/major_store_prices.ts" />
 var PopupMajorStore;
 (function (PopupMajorStore) {
@@ -37,6 +36,7 @@ var PopupMajorStore;
     const TEAM_GRID_RARITIES = [6, 5, 4, 3];
     const FEATURED_TEAM_COUNT = 10;
     const FEATURED_PAGE_COUNT = 15;
+    const FEATURED_CHAMPION_COUNT = 3;
     const SORT_OPTIONS = {
         'price-high-low': (a, b) => _EffectivePrice(b) - _EffectivePrice(a),
         'price-low-high': (a, b) => _EffectivePrice(a) - _EffectivePrice(b),
@@ -56,6 +56,12 @@ var PopupMajorStore;
             btnId: 'id-major-store-nav-team',
             isAvailable: () => true,
             show: (cp) => _ShowMainPanel(cp, VIEW_TEAMS),
+        },
+        {
+            key: 'champions',
+            btnId: 'id-major-store-nav-champions',
+            isAvailable: (cp) => State(cp).aFlatStickersData.some(s => s.champion),
+            show: (cp) => _ShowList(cp, _ChampionsListSource(cp)),
         },
         {
             key: 'event',
@@ -455,23 +461,20 @@ var PopupMajorStore;
         });
     }
     function _PickFeatured() {
-        const aPool = g_ActiveTournamentTeams.slice(0, FEATURED_TEAM_COUNT).flatMap(team => [
-            { teamId: team.teamid, playerCode: '' },
-            ...team.players.map(player => ({ teamId: team.teamid, playerCode: player.code })),
+        const aTeamPicks = g_ActiveTournamentTeams.slice(0, FEATURED_TEAM_COUNT).flatMap(team => [
+            { teamId: team.teamid, playerCode: '', champion: false },
+            ...team.players.map(player => ({ teamId: team.teamid, playerCode: player.code, champion: false })),
         ]);
-        const randomGen = new UniqueRandomUtils.UniqueRandomGenerator(0, aPool.length - 1);
-        const aPicks = [];
-        for (let i = 0; i < FEATURED_PAGE_COUNT; i++) {
-            const nRandom = randomGen.next();
-            if (nRandom === null)
-                break;
-            aPicks.push(aPool[nRandom]);
-        }
-        return aPicks;
+        const aChampionPicks = MajorStorePrices.HasChampionStickers()
+            ? g_ActiveTournamentTeams.flatMap(team => team.champions.map(player => ({ teamId: team.teamid, playerCode: player.code, champion: true })))
+            : [];
+        const aChampions = MajorStorePrices.Shuffle(aChampionPicks).slice(0, FEATURED_CHAMPION_COUNT);
+        const aTeams = MajorStorePrices.Shuffle(aTeamPicks).slice(0, FEATURED_PAGE_COUNT - aChampions.length);
+        return MajorStorePrices.Shuffle([...aChampions, ...aTeams]);
     }
     function _GetFeaturedStickers(cp, pick) {
         return State(cp).aFlatStickersData
-            .filter(s => s.teamId === pick.teamId && !s.champion &&
+            .filter(s => s.teamId === pick.teamId && s.champion === pick.champion &&
             (pick.playerCode ? s.playerCode === pick.playerCode : !s.isPlayer))
             .sort((a, b) => b.rarity - a.rarity);
     }
@@ -538,17 +541,8 @@ var PopupMajorStore;
         const aRows = TEAM_GRID_RARITIES.map(nRarity => ({
             icon: 'file://{images}/icons/ui/sticker_rarity_' + nRarity + '.svg',
             label: $.Localize('#major_store_filter_type_' + nRarity),
-            aStickers: aColumns.map(col => aStickers.find(s => !s.champion && s.rarity === nRarity && _InTeamGridColumn(s, col.code))),
+            aStickers: aColumns.map(col => aStickers.find(s => s.rarity === nRarity && _InTeamGridColumn(s, col.code))),
         }));
-        if (aStickers.some(s => s.champion)) {
-            aRows.unshift({
-                icon: 'file://{images}/icons/ui/trophy.svg',
-                label: $.Localize('#major_store_nav_tab_champions'),
-                aStickers: aColumns.map(col => aStickers
-                    .filter(s => s.champion && _InTeamGridColumn(s, col.code))
-                    .sort((a, b) => b.rarity - a.rarity)[0]),
-            });
-        }
         return { aColumns, aRows };
     }
     function _BuildTeamGrid(cp) {
@@ -560,7 +554,7 @@ var PopupMajorStore;
         if (!team) {
             return;
         }
-        const { aColumns, aRows } = _TeamGridLayout(team, State(cp).aFlatStickersData.filter(s => !s.isOrg && s.teamId === team.teamid));
+        const { aColumns, aRows } = _TeamGridLayout(team, State(cp).aFlatStickersData.filter(s => !s.isOrg && !s.champion && s.teamId === team.teamid));
         const elTitleRow = _AddGridRow(elGrid);
         _AddGridSpacer(elTitleRow, 'icon');
         aColumns.forEach(col => _AddGridTitle(elTitleRow, col.label));
@@ -675,7 +669,20 @@ var PopupMajorStore;
             title: _StickersTitle(cp, _OrgName()),
             navTabKey: 'event',
             isSearch: false,
-            getItems: (cp) => State(cp).aFlatStickersData.filter(s => s.isOrg),
+            getItems: (cp) => State(cp).aFlatStickersData
+                .filter(s => s.isOrg)
+                .sort((a, b) => b.rarity - a.rarity),
+        };
+    }
+    function _ChampionsListSource(cp) {
+        return {
+            title: _StickersTitle(cp, $.Localize('#major_store_nav_tab_champions')),
+            navTabKey: 'champions',
+            isSearch: false,
+            layoutClass: 'champions',
+            getItems: (cp) => State(cp).aFlatStickersData
+                .filter(s => s.champion)
+                .sort((a, b) => b.rarity - a.rarity),
         };
     }
     function _SearchListSource(szReturnTab) {
@@ -689,7 +696,9 @@ var PopupMajorStore;
     }
     function _ShowList(cp, source) {
         State(cp).listSource = source;
-        cp.FindChildInLayoutFile(VIEW_LIST).SetDialogVariable('list-title', source.title);
+        const elList = cp.FindChildInLayoutFile(VIEW_LIST);
+        elList.SetDialogVariable('list-title', source.title);
+        elList.SwitchClass('list-layout', source.layoutClass ?? '');
         cp.FindChildInLayoutFile('id-major-store-filter-row').visible = source.isSearch;
         _SetActiveNavTab(cp, source.navTabKey);
         _ShowMainPanel(cp, VIEW_LIST);

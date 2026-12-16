@@ -154,7 +154,6 @@ $2*20262<2B2H2N2T2
 .?AVValueNode@StringTrieBuilder@icu_73@@
 .?AVVectorizer@icu_73@@
 .?AVWholeStringBreakIterator@icu_73@@
-.?AVinvalid_argument@std@@
 .?AVoverflow_error@std@@
 .?AVregex_error@std@@
 .?AVstl_condition_variable_interface@details@Concurrency@@

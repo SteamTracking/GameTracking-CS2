@@ -1081,7 +1081,6 @@ avpriv_vga16_font
 avutil_configuration
 avutil_license
 avutil_version
-avx2
 avx512
 avxslow
 ayuv64be
@@ -1185,7 +1184,6 @@ ff_tempfile: Cannot allocate file name\n
 ff_tempfile: Cannot open temporary file %s\n
 fff$
 fffff
-ffffff
 fffffff
 fffff|``
 ffff|`
@@ -1422,7 +1420,6 @@ sse2slow
 sse3
 sse3slow
 sse4.1
-sse4.2
 ssse3
 stereo
 subtitle

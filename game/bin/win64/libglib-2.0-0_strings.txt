@@ -3364,7 +3364,6 @@ orig != NULL
 other->start != other->end
 out != NULL
 out - result <= len
-out of memory
 out_len != NULL
 outbuf + outbytes_left == channel->encoded_read_buf->str + channel->encoded_read_buf->len
 outfd=%p\n

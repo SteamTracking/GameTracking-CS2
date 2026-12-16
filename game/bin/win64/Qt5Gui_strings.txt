@@ -1768,7 +1768,6 @@ $qt_theme_
 >>\n/Length 
 >>\nendobj\n
 >>\nstream\n
-?333333
 ??$handleApplicationStateChanged@UAsynchronousDelivery@QWindowSystemInterface@@@QWindowSystemInterface@@SAXW4ApplicationState@Qt@@_N@Z
 ??$handleApplicationStateChanged@UDefaultDelivery@QWindowSystemInterface@@@QWindowSystemInterface@@SAXW4ApplicationState@Qt@@_N@Z
 ??$handleApplicationStateChanged@USynchronousDelivery@QWindowSystemInterface@@@QWindowSystemInterface@@SAXW4ApplicationState@Qt@@_N@Z
@@ -6486,7 +6485,6 @@ $qt_theme_
 ?familyName@QRawFont@@QEBA?AVQString@@XZ
 ?fatal@QMessageLogger@@QEBAXPEBDZZ
 ?fetchMore@QAbstractItemModel@@UEAAXAEBVQModelIndex@@@Z
-?ffffff
 ?file@QFileOpenEvent@@QEBA?AVQString@@XZ
 ?fileData@QZipReader@@QEBA?AVQByteArray@@AEBVQString@@@Z
 ?fileIcon@QPlatformTheme@@UEBA?AVQIcon@@AEBVQFileInfo@@V?$QFlags@W4IconOption@QPlatformTheme@@@@@Z
@@ -31959,7 +31957,6 @@ features
 female
 ferp
 fffff
-ffffff
 ffffff)@ShortcutContext
 ffffff9@
 ffffffi@
@@ -34097,7 +34094,6 @@ oslash
 oslashacute
 otilde
 otimes
-out of memory
 out of place
 out-of-date sRGB profile with no signature
 outline

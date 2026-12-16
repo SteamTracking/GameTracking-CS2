@@ -5812,7 +5812,6 @@
 .?AVbad_weak_ptr@std@@
 .?AVcodecvt_base@std@@
 .?AVexception@stdext@@
-.?AVinvalid_argument@std@@
 .?AVoverflow_error@std@@
 .?AVregex_error@std@@
 .COW
@@ -46674,7 +46673,6 @@ feedback_metadata_map
 feedback_normalization
 feedback_vector_map
 feedback_vectors_for_profiling_tools
-ffffff
 ffffff\f@
 ffree
 field type generalization
@@ -47743,9 +47741,6 @@ invalid frame
 invalid header
 invalid parameters and registers in generator
 invalid stod argument
-invalid stof argument
-invalid stoul argument
-invalid stoull argument
 invalid suspender object for suspend
 invalid table size
 invalid uniqueContextId
@@ -50031,7 +50026,6 @@ step_run
 sticky
 sticky_string
 stod argument out of range
-stof argument out of range
 stone
 stopPreciseCoverage
 stopSampling
@@ -50045,8 +50039,6 @@ store_handler1_map
 store_handler2_map
 store_handler3_map
 stos
-stoul argument out of range
-stoull argument out of range
 str->length() == 0
 strcmp(unit, "minutes") == 0 || strcmp(unit, "seconds") == 0
 streamId

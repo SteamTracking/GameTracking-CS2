@@ -8031,7 +8031,6 @@ fIll : high central unrounded vowel
 fIll : semi-high front unrounded vowel
 faceposermodel
 fallOffLineColor
-ffffff
 ffmpeg
 filterComboBox
 filterSizeLabel

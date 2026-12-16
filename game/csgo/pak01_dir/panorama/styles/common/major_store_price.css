@@ -41,11 +41,16 @@
 	transform: translateY(-2px);
 }
 
-.major-store__item-sale__discount,.major-store__item-sale__regular
+.major-store__item-sale__regular
 {
 	visibility: collapse;
 	vertical-align: center;
 	font-size: 16px;
+}
+
+.major-store__item-sale__discount
+{
+	font-size: 20px;
 }
 
 .on-sale .major-store__item-sale__discount,.on-sale .major-store__item-sale__regular
@@ -56,7 +61,7 @@
 .major-store__item-sale__discount
 {
 	margin-right: 6px;
-	padding: 0px 4px;
+	padding: 4px 4px;
 	color: white;
 	background-color: major-accent-color;
 }

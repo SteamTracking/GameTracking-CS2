@@ -33701,6 +33701,52 @@
 	"StickerKit_desc_singapore2026_signature_z4kr_gold" "This gold sticker was autographed by professional player Zhang Sike playing for Lynn Vision at the PGL Singapore 2026 CS2 Major Championship."
 
 
+	"StickerKit_singapore2026_signature_fallen_champion" "FalleN (Champion) | Singapore 2026"
+	"StickerKit_desc_singapore2026_signature_fallen_champion" "This sticker was autographed by professional player Gabriel Toledo playing for FURIA, Champion at the PGL Singapore 2026 CS2 Major Championship."
+	"StickerKit_singapore2026_signature_fallen_foil_champion" "FalleN (Foil, Champion) | Singapore 2026"
+	"StickerKit_desc_singapore2026_signature_fallen_foil_champion" "This foil sticker was autographed by professional player Gabriel Toledo playing for FURIA, Champion at the PGL Singapore 2026 CS2 Major Championship."
+	"StickerKit_singapore2026_signature_fallen_holo_champion" "FalleN (Holo, Champion) | Singapore 2026"
+	"StickerKit_desc_singapore2026_signature_fallen_holo_champion" "This holographic sticker was autographed by professional player Gabriel Toledo playing for FURIA, Champion at the PGL Singapore 2026 CS2 Major Championship."
+	"StickerKit_singapore2026_signature_fallen_gold_champion" "FalleN (Gold, Champion) | Singapore 2026"
+	"StickerKit_desc_singapore2026_signature_fallen_gold_champion" "This gold sticker was autographed by professional player Gabriel Toledo playing for FURIA, Champion at the PGL Singapore 2026 CS2 Major Championship."
+
+	"StickerKit_singapore2026_signature_kscerato_champion" "KSCERATO (Champion) | Singapore 2026"
+	"StickerKit_desc_singapore2026_signature_kscerato_champion" "This sticker was autographed by professional player Kaike Cerato playing for FURIA, Champion at the PGL Singapore 2026 CS2 Major Championship."
+	"StickerKit_singapore2026_signature_kscerato_foil_champion" "KSCERATO (Foil, Champion) | Singapore 2026"
+	"StickerKit_desc_singapore2026_signature_kscerato_foil_champion" "This foil sticker was autographed by professional player Kaike Cerato playing for FURIA, Champion at the PGL Singapore 2026 CS2 Major Championship."
+	"StickerKit_singapore2026_signature_kscerato_holo_champion" "KSCERATO (Holo, Champion) | Singapore 2026"
+	"StickerKit_desc_singapore2026_signature_kscerato_holo_champion" "This holographic sticker was autographed by professional player Kaike Cerato playing for FURIA, Champion at the PGL Singapore 2026 CS2 Major Championship."
+	"StickerKit_singapore2026_signature_kscerato_gold_champion" "KSCERATO (Gold, Champion) | Singapore 2026"
+	"StickerKit_desc_singapore2026_signature_kscerato_gold_champion" "This gold sticker was autographed by professional player Kaike Cerato playing for FURIA, Champion at the PGL Singapore 2026 CS2 Major Championship."
+
+	"StickerKit_singapore2026_signature_molodoy_champion" "molodoy (Champion) | Singapore 2026"
+	"StickerKit_desc_singapore2026_signature_molodoy_champion" "This sticker was autographed by professional player Golubenko Danil playing for FURIA, Champion at the PGL Singapore 2026 CS2 Major Championship."
+	"StickerKit_singapore2026_signature_molodoy_foil_champion" "molodoy (Foil, Champion) | Singapore 2026"
+	"StickerKit_desc_singapore2026_signature_molodoy_foil_champion" "This foil sticker was autographed by professional player Golubenko Danil playing for FURIA, Champion at the PGL Singapore 2026 CS2 Major Championship."
+	"StickerKit_singapore2026_signature_molodoy_holo_champion" "molodoy (Holo, Champion) | Singapore 2026"
+	"StickerKit_desc_singapore2026_signature_molodoy_holo_champion" "This holographic sticker was autographed by professional player Golubenko Danil playing for FURIA, Champion at the PGL Singapore 2026 CS2 Major Championship."
+	"StickerKit_singapore2026_signature_molodoy_gold_champion" "molodoy (Gold, Champion) | Singapore 2026"
+	"StickerKit_desc_singapore2026_signature_molodoy_gold_champion" "This gold sticker was autographed by professional player Golubenko Danil playing for FURIA, Champion at the PGL Singapore 2026 CS2 Major Championship."
+
+	"StickerKit_singapore2026_signature_yekindar_champion" "YEKINDAR (Champion) | Singapore 2026"
+	"StickerKit_desc_singapore2026_signature_yekindar_champion" "This sticker was autographed by professional player Mareks Galinskis playing for FURIA, Champion at the PGL Singapore 2026 CS2 Major Championship."
+	"StickerKit_singapore2026_signature_yekindar_foil_champion" "YEKINDAR (Foil, Champion) | Singapore 2026"
+	"StickerKit_desc_singapore2026_signature_yekindar_foil_champion" "This foil sticker was autographed by professional player Mareks Galinskis playing for FURIA, Champion at the PGL Singapore 2026 CS2 Major Championship."
+	"StickerKit_singapore2026_signature_yekindar_holo_champion" "YEKINDAR (Holo, Champion) | Singapore 2026"
+	"StickerKit_desc_singapore2026_signature_yekindar_holo_champion" "This holographic sticker was autographed by professional player Mareks Galinskis playing for FURIA, Champion at the PGL Singapore 2026 CS2 Major Championship."
+	"StickerKit_singapore2026_signature_yekindar_gold_champion" "YEKINDAR (Gold, Champion) | Singapore 2026"
+	"StickerKit_desc_singapore2026_signature_yekindar_gold_champion" "This gold sticker was autographed by professional player Mareks Galinskis playing for FURIA, Champion at the PGL Singapore 2026 CS2 Major Championship."
+
+	"StickerKit_singapore2026_signature_yuurih_champion" "yuurih (Champion) | Singapore 2026"
+	"StickerKit_desc_singapore2026_signature_yuurih_champion" "This sticker was autographed by professional player Yuri Boian playing for FURIA, Champion at the PGL Singapore 2026 CS2 Major Championship."
+	"StickerKit_singapore2026_signature_yuurih_foil_champion" "yuurih (Foil, Champion) | Singapore 2026"
+	"StickerKit_desc_singapore2026_signature_yuurih_foil_champion" "This foil sticker was autographed by professional player Yuri Boian playing for FURIA, Champion at the PGL Singapore 2026 CS2 Major Championship."
+	"StickerKit_singapore2026_signature_yuurih_holo_champion" "yuurih (Holo, Champion) | Singapore 2026"
+	"StickerKit_desc_singapore2026_signature_yuurih_holo_champion" "This holographic sticker was autographed by professional player Yuri Boian playing for FURIA, Champion at the PGL Singapore 2026 CS2 Major Championship."
+	"StickerKit_singapore2026_signature_yuurih_gold_champion" "yuurih (Gold, Champion) | Singapore 2026"
+	"StickerKit_desc_singapore2026_signature_yuurih_gold_champion" "This gold sticker was autographed by professional player Yuri Boian playing for FURIA, Champion at the PGL Singapore 2026 CS2 Major Championship."
+
+
 	"CSGO_CollectibleCoin_singapore2026_Champion"				"Champion at PGL Singapore 2026"
 	"CSGO_CollectibleCoin_singapore2026_Champion_Desc"			"This championship trophy was awarded to the Champion at the PGL Singapore 2026 CS2 Major Championship."
 	"CSGO_CollectibleCoin_singapore2026_Finalist"				"Finalist at PGL Singapore 2026"
@@ -42642,6 +42688,11 @@
 		"SFUI_Store_Offer_Days_Remaining_bid:f"		"{d:daysremaining} {daysremaining, plural, one{day} other{days}} remaining to bid on this offer"
 		"SFUI_Store_Offer_Days_Remaining_last_claim:f"	"Last chance to claim this offer"
 		"SFUI_Store_Offer_Days_Remaining_last_bid:f"	"Last chance to bid on this offer"
+		"SFUI_Store_Offer_Short_Days_Remaining:f"				"{d:daysremaining} {daysremaining, plural, one{day} other{days}} Remaining"
+		"SFUI_Store_Offer_Short_Days_Remaining_claim:f"			"{d:daysremaining} {daysremaining, plural, one{day} other{days}} remaining"
+		"SFUI_Store_Offer_Short_Days_Remaining_bid:f"			"{d:daysremaining} {daysremaining, plural, one{day} other{days}} remaining"
+		"SFUI_Store_Offer_Short_Days_Remaining_last_claim:f"	"Leaving soon"
+		"SFUI_Store_Offer_Short_Days_Remaining_last_bid:f"		"Leaving soon"
 
 		"SFUI_Store_Last_Chance"                    "Last Chance"
 		"SFUI_Store_Limited_Time_Tagline"           "To Claim This Offer"
@@ -44600,6 +44651,9 @@
 
 		"CSGO_Collectible_GlobalGeneral2026"		"2026 Service Medal"
 		"CSGO_Collectible_Desc_GlobalGeneral2026"	"Awarded for outstanding service and achievement in 2026."
+
+		"CSGO_Collectible_GlobalGeneral2027"		"2027 Service Medal"
+		"CSGO_Collectible_Desc_GlobalGeneral2027"	"Awarded for outstanding service and achievement in 2027."
 
 		"CSGO_Collectible_PremierSeason1Coin"		"Premier Season One Medal"
 		"CSGO_Collectible_PremierSeason1Coin_Desc"	"This is a commemorative Premier Medal awarded for your active participation in Premier Season One."
@@ -47238,6 +47292,7 @@
 		"SFUI_OfficialDatacenterID_49"		"China, Guangdong"
 		"SFUI_OfficialDatacenterID_51"		"China, Beijing"
 		"SFUI_OfficialDatacenterID_52"		"EU, Falkenstein"
+		"SFUI_OfficialDatacenterID_59"		"EU, Helsinki"
 
 		"SFUI_UserAlert_HighPings"			"Your best ping to official servers is %s1 ms."
 		"SFUI_UserAlert_Unreachable"		"Failed to reach any official servers."
@@ -54612,7 +54667,7 @@
 		"major_store_balance_popup_visit"	"Visit The Major Hub & Shop"
 		"major_store_price"				"{d:price} <img src='file://{images}/icons/ui/major_coin.svg' class='inline-coin-icon'/>"
 		"major_store_discount"			"-{d:discount}%"
-		"major_store_sale_banner"		"Up to {d:discount}% Off Stickers"
+		"major_store_sale_banner"		"Up to {d:discount}% off Stickers"
 		"major_store_price-pctdown"		"{d:price} <img src='file://{images}/icons/ui/major_coin.svg' class='inline-coin-icon'/>  ↓{d:reduction}%"
 		"major_store_price-change"		"{d:price-change}" 
 		"major_store_total-price"		"{d:total-price} <img src='file://{images}/icons/ui/major_coin.svg' class='inline-coin-icon'/>"

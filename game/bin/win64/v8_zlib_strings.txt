@@ -97,7 +97,6 @@ SystemFunction036
 compressed data error
 internal error: deflate stream corrupt
 internal error: inflate stream corrupt
-out of memory
 out of room to push characters
 request does not fit in a size_t
 request does not fit in an int

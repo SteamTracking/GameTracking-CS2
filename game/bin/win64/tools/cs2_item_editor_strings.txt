@@ -3736,7 +3736,6 @@ exposed_params.
 extra_wearable
 eyes_follow
 fan_shield
-fast
 field
 file://{images}/
 file://{images}/%s

@@ -459,7 +459,6 @@ error occurred in the Windows Graphics Device Interface
 error while reading from input stream
 error while writing to output stream
 even-odd
-fast
 file not found
 fill: count %d [no-op %d], elaspsed %f [%f%%]\n
 general
@@ -494,7 +493,6 @@ no error has occurred
 no saved group to pop, i.e. cairo_pop_group() without matching cairo_push_group()
 non-zero
 other surface
-out of memory
 paint: count %d [no-op %d], elapsed %f [%f%%]\n
 pixel-aligned
 pixman: Disabled %s implementation\n

@@ -726,11 +726,8 @@ var PopupPetPhotoBooth;
         _m_verifyJob = $.Schedule(CAPTURE_VERIFY_SEC, () => { _VerifyPhoto(strFileName, 1); });
     }
     function _WriteLayerJPEG(strFileName) {
-        const strPath = GameInterfaceAPI.PreparePetPhoto(_m_petId, strFileName);
-        if (!strPath) {
-            return;
+        if (!GameInterfaceAPI.WritePetPhoto(_m_elCaptured, _m_petId, strFileName, PHOTO_MAX_LONG_EDGE, PHOTO_JPEG_QUALITY)) {
         }
-        _m_elCaptured.WriteCompositionLayerJPEG(strPath, 'USRLOCAL', PHOTO_MAX_LONG_EDGE, PHOTO_JPEG_QUALITY);
     }
     function _VerifyPhoto(strFileName, nTry) {
         _m_verifyJob = undefined;
@@ -751,7 +748,7 @@ var PopupPetPhotoBooth;
         _WarnPhotoFailed();
     }
     function _PhotoOnDisk(strFileName) {
-        return GameInterfaceAPI.FindFiles(PetPhotoTag.LibraryFolder(_m_petId) + '/' + strFileName, 'USRLOCAL').length > 0;
+        return GameInterfaceAPI.HasPetPhoto(_m_petId, strFileName);
     }
     let _m_bSaveFailureShown = false;
     function _WarnPhotoFailed() {

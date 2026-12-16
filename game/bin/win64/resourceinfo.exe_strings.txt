@@ -4839,7 +4839,6 @@ failed loading private key
 failed loading public key
 falloff_left
 falloff_right
-fast
 fast_strobe
 fatal
 favouriteDrink
@@ -5949,7 +5948,6 @@ otherRevInfoFormat
 othername
 othername error
 othername:<unsupported>
-out of memory
 ownerlog
 p is not prime
 p not prime

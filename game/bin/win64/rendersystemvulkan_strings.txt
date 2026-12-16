@@ -178,7 +178,7 @@
 (%s): ADD %s = %s\n
 (%s): Setting %s to %s\n
 (On the line reading %s):\n
-*** CVfx::StartupSanityCheck(7445): Programmer Error! The order of VfxVariableSourceType_t does not match s_shaderVariableSource!\n
+*** CVfx::StartupSanityCheck(7556): Programmer Error! The order of VfxVariableSourceType_t does not match s_shaderVariableSource!\n
 *** Error masking unused parts! Equal sign not found after token "%s"! (line %d)\n
 *** IL "%s": Unable to create input layout; layout has %d fields, which is more than %d!\n
 *** VB "%s": Failed to lock!\n
@@ -187,10 +187,10 @@
 *** VB "%s": Tried to lock too much memory (%s > %s)!\n
 *** VB "%s": Tried to lock too much memory for subregion (%s > %s)!\n
 *** VB "%s": Tried to lock twice without an unlock!\n
-*** VfxPopulateSourceCache(1209): Error opening file "%s"!\n\n
-*** VfxPopulateSourceCache(1217): Error opening file "%s"!\n\n
-*** VfxReadAndPrepForCrc(1369): Source cache incomplete, file "%s" missing!\n\n
-*** VfxReadAndPrepForCrc(1381): Error masking unused parts for "%s"!\n\n
+*** VfxPopulateSourceCache(1210): Error opening file "%s"!\n\n
+*** VfxPopulateSourceCache(1218): Error opening file "%s"!\n\n
+*** VfxReadAndPrepForCrc(1370): Source cache incomplete, file "%s" missing!\n\n
+*** VfxReadAndPrepForCrc(1382): Error masking unused parts for "%s"!\n\n
 *.spv
 +v$x+v$xv$+xv+$xv$+x+$vx+$vx$v+x+$vx$+vx+v $+v $v $+v +$v $++$ v+$ v$ v++$ v$+ v+xv$+ v$v$ +v+ $v$ ++x$v+ $v$v ++ $v$ +v
 , channels = 
@@ -2204,13 +2204,13 @@ ZIPVSetField
 \n*** A feature alias in %s doesn't start with "F_"! Aborting shader compile!\n\n
 \n*** A feature in %s doesn't start with "F_"! Aborting shader compile!\n\n
 \n*** A static combo in %s doesn't start with "S_"! Aborting shader compile!\n\n
-\n*** CVfx::ParseBoolFromFile(6755): Error opening file "%s"!\n\n
-\n*** CVfx::ParseCombosAndRulesFromFileHelper(6952): Error opening file "%s"!\n\n
-\n*** CVfx::ParseDescriptionFromFile(6840): Error opening file "%s"!\n\n
-\n*** CVfx::ParseFeaturesFromFile(6441): Error opening file "%s"!\n\n
-\n*** CVfx::ParseIncludeFiles(6399): Error opening include file in features list"%s"!\n\n
-\n*** CVfx::ParseModesFromFile(6249): Error opening file "%s"!\n\n
-\n*** CVfx::ParseVersionFromFile(6801): Error opening file "%s"!\n\n
+\n*** CVfx::ParseBoolFromFile(6866): Error opening file "%s"!\n\n
+\n*** CVfx::ParseCombosAndRulesFromFileHelper(7063): Error opening file "%s"!\n\n
+\n*** CVfx::ParseDescriptionFromFile(6951): Error opening file "%s"!\n\n
+\n*** CVfx::ParseFeaturesFromFile(6552): Error opening file "%s"!\n\n
+\n*** CVfx::ParseIncludeFiles(6510): Error opening include file in features list"%s"!\n\n
+\n*** CVfx::ParseModesFromFile(6360): Error opening file "%s"!\n\n
+\n*** CVfx::ParseVersionFromFile(6912): Error opening file "%s"!\n\n
 \n*** Combo "%s" in %s doesn't match a known combo source!\n\n
 \n*** Combo "%s" in %s either does not follow the 0..N format, is not a valid dynamic combo name, or doesn't match an existing feature or mode argument!\n\n
 \n*** Combo "%s" in %s has arg %s that doesn't match an existing feature!\n\n
@@ -2265,8 +2265,8 @@ ZIPVSetField
 \n*** Unable to parse Version in HEADER section of %s!\n\n
 \n*** Unknown rule "%s" in %s!\n\n
 \n*** Unknown text found in FEATURES section in %s: "%s"\n\n
-\n*** VfxGetCompileTargetsFromVfxFile(1484): Error opening file "%s"!\n\n
-\n*** VfxGetUsedShaderProgramsFromVfxFile(1561): Error opening file "%s"!\n\n
+\n*** VfxGetCompileTargetsFromVfxFile(1485): Error opening file "%s"!\n\n
+\n*** VfxGetUsedShaderProgramsFromVfxFile(1562): Error opening file "%s"!\n\n
 \n***ASSERT FAILED*** Image data section has too many channels (%d).
 \n***ASSERT FAILED*** Pointer is null.
 \n***ERROR*** [DecompressRle] Malformed RLE data encountered

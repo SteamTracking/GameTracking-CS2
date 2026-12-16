@@ -21,7 +21,7 @@ var g_ActiveTournamentInfo = {
     itemid_charge: 5409,
     itemid_dynamic_souvenirs: 5423,
     itemid_dynamic_stickers: 5416,
-    itemid_champion_stickers: 0,
+    itemid_champion_stickers: 5425,
     itemid_rankings_stickers: 0,
     souvenir_cost: 1,
     num_global_offerings: 1,
@@ -259,7 +259,68 @@ var g_ActiveTournamentTeams = [
                 rankingids: [],
             },
         ],
-        champions: [],
+        champions: [
+            {
+                playerid: 424467,
+                code: 'fallen',
+                nick: 'FalleN',
+                stickerids: [
+                    12711,
+                    12712,
+                    12713,
+                    12714
+                ],
+                rankingids: [],
+            },
+            {
+                playerid: 98234764,
+                code: 'kscerato',
+                nick: 'KSCERATO',
+                stickerids: [
+                    12715,
+                    12716,
+                    12717,
+                    12718
+                ],
+                rankingids: [],
+            },
+            {
+                playerid: 240716562,
+                code: 'molodoy',
+                nick: 'molodoy',
+                stickerids: [
+                    12719,
+                    12720,
+                    12721,
+                    12722
+                ],
+                rankingids: [],
+            },
+            {
+                playerid: 174136197,
+                code: 'yekindar',
+                nick: 'YEKINDAR',
+                stickerids: [
+                    12723,
+                    12724,
+                    12725,
+                    12726
+                ],
+                rankingids: [],
+            },
+            {
+                playerid: 204704832,
+                code: 'yuurih',
+                nick: 'yuurih',
+                stickerids: [
+                    12727,
+                    12728,
+                    12729,
+                    12730
+                ],
+                rankingids: [],
+            },
+        ],
     },
     {
         teamid: 134,
@@ -2512,4 +2573,5 @@ var g_ActiveTournamentDynamicSouvenirFaux = 'R-1152921504606714548';
 var g_ActiveTournamentDynamicContainers = [
     5416,
     5423,
+    5425,
 ];

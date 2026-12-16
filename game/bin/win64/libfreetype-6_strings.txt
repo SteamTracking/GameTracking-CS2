@@ -852,7 +852,6 @@ exclamdown
 exclamdownsmall
 exclamsmall
 fallback-script
-ffffff
 figuredash
 fijkdbh
 five

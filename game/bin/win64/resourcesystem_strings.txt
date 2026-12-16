@@ -290,10 +290,9 @@ vpdi
 vphys
 vptest
 vrman
-vseq
 vsgraph
 vsndevts
-vsndstck
+vsndstckvseq
 vsurf
 vsvg
 vvis

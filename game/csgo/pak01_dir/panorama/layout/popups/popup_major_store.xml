@@ -12,7 +12,6 @@
 		<include src="s2r://panorama/scripts/common/eventutil.vts" />
 		<include src="s2r://panorama/scripts/inspect.vts" />
 		<include src="s2r://panorama/scripts/popups/popup_acknowledge_item.vts" />
-		<include src="s2r://panorama/scripts/common/unique_random_number.vts" />
 		<include src="s2r://panorama/scripts/common/formattext.vts" />
 		<include src="s2r://panorama/scripts/common/add_major_tokens_anim.vts" />
 		<include src="s2r://panorama/scripts/common/major_store_prices.vts" />
@@ -145,6 +144,10 @@
 					<Panel class="popup-major-store__nav-bar-content">
 						<RadioButton id="id-major-store-nav-team" group="store_nav" class="popup-major-store__nav-tab">
 							<Label text="#major_store_nav_tab_team_and_player" />
+						</RadioButton>
+						<RadioButton id="id-major-store-nav-champions" group="store_nav" class="popup-major-store__nav-tab">
+							<Label text="#major_store_nav_tab_champions" />
+							<Label class="popup-major-store__nav-tab__new" text="#Store_Price_New" hittest="false" />
 						</RadioButton>
 						<RadioButton id="id-major-store-nav-event" group="store_nav" class="popup-major-store__nav-tab">
 							<Label text="#major_store_nav_tab_event" />

@@ -36,11 +36,13 @@
  - context match\n
  - context mismatch: %s\n
  -codemsg "
+ A33
  Base Class Array'
  Base Class Descriptor at (
  Class Hierarchy Descriptor'
  Complete Object Locator'
  File
+ HUF_buildCTable error \n
  Type Descriptor'
  [%llu]
  [clone 
@@ -169,6 +171,7 @@ $xmm9
 %14.3f %12.2f
 %14s %10s
 %24s
+%2u :%7u \n
 %3d: <unknown relationship %d>\n
 %3d: Cache - group %u, mask 0x%llx\n
 %3d: Cache - mask 0x%llx\n
@@ -291,10 +294,13 @@ $xmm9
 %s: member count overflow (%u)\n
 %s: no space for allocation of %u\n
 %s: out of memory, falling back to regular allocators\n
+%s: per byte: DP positions %.2f, literal relax %.2f, rep relax %.1f, new relax %.1f\n
 %s: requested conversion of %d chars\n
 %s: string format requested %d chars\n
 %s: string length overflows (is %d, adding %d)\n
 %s: string length overflows (is %d, need %d unused)\n
+%s: suffix finder tsc/B: read %.0f stamp %.0f post %.0f\n
+%s: tree searches %.2f/B, visits %.1f per search\n
 %s: unable to find %s in '%s'\n
 %s: unable to grow count by %u (currently %u)\n
 %s: unable to load '%s', error %d\n
@@ -478,17 +484,28 @@ $xmm9
 --------------\n%3i convars/concommands for [%s]\n
 --------------\n%3i total convars/concommands\n
 -. +0123456789.
+-H -l 0.6 -w 24 -F 0 -e 5 -d 1 -h 20 -n 64 -p 0 -u 384 -f
+-H -l 0.6 -w 24 -F 1 -e 4 -r 4 -d 16 -h 18 -n 256 -p 0 -u 384 -f
+-H -l 0.6 -w 24 -F 2 -e 4 -r 5 -d 32 -h 18 -n 256 -p 0 -3 -g 20 -u 384 -f
+-H -l 0.6 -w 24 -k 1 -p 1 -L 4 -m row -r 5 -d 32 -e 4 -3 -g 20 -n 256 -W 1 -q 0.5 -2
+-H -l 0.6 -w 24 -k 2 -A 4 -p 1 -L 4 -m bt -d 16 -n 256 -C 32 -W 1 -q 0.5 -2 -K 1 -Z 1024
+-H -l 0.6 -w 24 -k 4 -A 4 -p 1 -L 4 -m bt -d 32 -n 256 -C 32 -W 1 -q 0.5 -2 -Z 1024
+-H -l 0.6 -w 27 -d 16 -n 999 -k 4 -K 1 -p 1 -L 64 -A 8 -E 4 -G 4 -C 32 -W 1 -q 0.5 -2
+-H -l 0.6 -w 27 -d 32 -n 999 -k 5 -K 2 -p 2 -L 64 -A 8 -E 4 -G 4 -W 2 -q 0.5 -2 -j 2
+-P (command position context) is not supported by the table relax
 -RestartSelfFromAlternateLocation_RelaunchTime
 -abandoned
 -assert
 -assert_content
 -attachtodebugger
+-b: 1..256 KB
 -breakimmediately
 -cached
 -error
 -extended
 -inf
 -noautoargs
+-r: 4, 5 or 6
 -retire
 -rollback
 -testscript
@@ -517,6 +534,7 @@ $xmm9
 .?AV?$CConCommandMemberAccessor@VCCvar@@@@
 .?AV?$CMemPassAllocT@U?$LLA_AddAlignedSelectors@ULowLevelAllocationScheme_mimalloc@@@@@@
 .?AV?$CParallelLambdaJob@V<lambda_1>@?9??ParallelForSharedCode@@YAXHHPEBDAEBV?$function@$$A6AXHH@Z@std@@HHW4JobPriority_t@@@Z@@CParallelProcessLauncher@@
+.?AV?$CParallelLambdaJob@V<lambda_1>@?P@??CompressFrame@CCompressZ3@@IEAAHPEBX_KAEAVCUtlBuffer@@@Z@@CParallelProcessLauncher@@
 .?AV?$CParallelProcessorAbstract@V?$CParallelProcessor@HV?$CMemberFuncJobItemProcessor@HVCCallQueue@@V1@@@$00@@@@
 .?AV?$CRefCountServiceBase@VCRefMT@@@@
 .?AV?$CRefCounted1@VIRefCounted@@V?$CRefCountServiceBase@VCRefMT@@@@@@
@@ -529,6 +547,13 @@ $xmm9
 .?AV?$_Func_base@X$$V@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_1>@?3??StopThreads@CThreadPool@@AEAAX_N@Z@X$$V@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_1>@?8??FiberPoolDefaultWorker@@YA_KPEAX@Z@X$$V@std@@
+.?AV?$_Ref_count@UChunkPrep@codec@isa_avx2@z3@@@std@@
+.?AV?$_Ref_count_obj2@UDict@codec@isa_avx2@z3@@@std@@
+.?AV?$_Ref_count_obj2@UState@BinaryTree@parse@isa_avx2@z3@@@std@@
+.?AV?$_Ref_count_obj2@UState@FastFinder@parse@isa_avx2@z3@@@std@@
+.?AV?$_Ref_count_obj2@USuffixTree@parse@isa_avx2@z3@@@std@@
+.?AV?$_Ref_count_obj2@V?$vector@UNode3@SuffixTree@parse@isa_avx2@z3@@V?$allocator@UNode3@SuffixTree@parse@isa_avx2@z3@@@std@@@std@@@std@@
+.?AV?$_Ref_count_obj2@VPrefixCache@parse@isa_avx2@z3@@@std@@
 .?AV?$format_facet@Vlocale@std@@@v12@fmt@@
 .?AV?$numpunct@D@std@@
 .?AVCAsyncScheduledFunctionManager@@
@@ -640,6 +665,7 @@ $xmm9
 .?AV_Facet_base@std@@
 .?AV_Generic_error_category@std@@
 .?AV_Locimp@locale@std@@
+.?AV_Ref_count_base@std@@
 .?AV_System_error@std@@
 .?AV__non_rtti_object@std@@
 .?AVbad_alloc@std@@
@@ -652,6 +678,7 @@ $xmm9
 .?AVexception@std@@
 .?AVfacet@locale@std@@
 .?AVformat_error@v12@fmt@@
+.?AVinvalid_argument@std@@
 .?AVlength_error@std@@
 .?AVlogic_error@std@@
 .?AVout_of_range@std@@
@@ -750,6 +777,7 @@ $xmm9
 0 0 0
 0 0 0 0
 0 0 0 255
+0.9.0
 00000000-0000-0000-0000-000000000000
 00010203040506070809101112131415161718192021222324252627282930313233343536373839404142434445464748495051525354555657585960616263646566676869707172737475767778798081828384858687888990919293949596979899
 0123456789ABCDEF
@@ -775,6 +803,7 @@ $xmm9
 ;BIb?
 ;srv*http://symbols/windows
 <!-- kv3 encoding:%s:version{%s} format:%s:version{%s} -->\n
+<!-- schema 
 </link>
 </script>
 << NULL >>\n
@@ -806,6 +835,7 @@ $xmm9
 <unknown>
 >::operator ()
 ?0123456789ABCDEF~~~~~~~~~~~~~~~~
+?333333
 ??0?$CUniformRandomStreamImpl@VCAtomicMutex@@@@QEAA@H@Z
 ??0?$CUniformRandomStreamImpl@VCAtomicMutex@@@@QEAA@XZ
 ??0?$CUniformRandomStreamImpl@VCThreadNullMutex@@@@QEAA@H@Z
@@ -2336,7 +2366,10 @@ $xmm9
 ?_FooHacked_DontEverCallMe@Hack_WatchWindow_t@@SAPEBU1@PEBX@Z
 ?base64_decode@@YA_NAEAVCUtlBuffer@@AEBV1@@Z
 ?base64_encode@@YA_NAEAVCUtlBuffer@@AEBV1@@Z
+?ffffff
 ?s_iCurrentUniqueNodeID@CVProfNode@@1V?$CInterlockedIntT@H$03@@A
+@333333
+@ffffff
 ABCDEFGHIJKLMNOPQRSTUVWXYZ
 ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/
 ADVAPI32.dll
@@ -2511,6 +2544,7 @@ Background Thread
 Background Threads
 Bad Shortcut
 Bad dynamic_cast!
+Bad empty binary block\n
 Bad exponent in floating point number
 Bad expression operator: '%c%c', expected C style boolean expression operator.
 Bad expression token: %c in expression "%s"
@@ -2559,6 +2593,7 @@ Break on unknown stall cause
 BreakCommand
 BreakPieceEmbedded
 BreakPieceExternal
+Breaking content into %u epochs of size %u\n
 BroadcastAssertionMiniDumpContext_t
 BroadcastAssertionMiniDumpHandler - [Invoking crashdumpmailer]\n
 Buffers extend past the end of the input (%llu bytes)\n
@@ -2877,6 +2912,7 @@ CChoiceAnimNode
 CChoreoAnimNode
 CCommand::Tokenize: Encountered command which overflows the tokenizer buffer.. Skipping!\n
 CCommentAnimNode
+CCompressZ3::CompressFrame(), C:\buildworker\csgo_rel_win64\build\src\tier0\keyvalues3_binarywriter.cpp:1203
 CConditionBase
 CConditionBaseConstPtr
 CConditionBasePtr
@@ -3432,6 +3468,7 @@ Compilation units ran off the end of .debug_info\n
 Compressed entry encoding index out of range (%u)\n
 Compressed entry table is not sorted\n
 Compression unsupported for format %u\n
+Computing frequencies\n
 ConDMsg
 ConVar
 Conditional Error: %s\n
@@ -3502,6 +3539,7 @@ Coroutine_YieldToMain
 Could not execute the command:\n   %s\nOS error message:\n   "%s"\n
 Could not hand the child process off to the kill job, aborting it:\n   %s\nOS error message:\n   "%s"\n
 Could not read from pipe associated with command %s\nWindows gave the error message:\n   "%s"\n
+Couldn't create a z3 decoder
 Couldn't window icon! %s\n
 CreateCommandLine
 CreateCompatibleBitmap
@@ -3707,6 +3745,8 @@ FAIL: !Validate()\n
 FAIL: Not all items popped\n
 FAILED
 FALSE
+FASTCOVER must have at least one input file\n
+FASTCOVER parameters incorrect\n
 FATAL
 FATAL ERROR: 
 FCMOV 
@@ -3723,15 +3763,27 @@ FF\n@acosf
 FILE
 FLOAT
 FRENCH
+FSE_normalizeCount error with litLengthCount \n
+FSE_normalizeCount error with matchLengthCount \n
+FSE_normalizeCount error with offcodeCount \n
+FSE_writeNCount error with litlengthNCount \n
+FSE_writeNCount error with matchLengthNCount \n
+FSE_writeNCount error with offcodeNCount \n
 FUNC
 FaceTo
 Facing_Heading
 Failed during call to CDirWatcher::SetDirToWatch for directory '%s'\n
 Failed to CreateFileW for '%s'
+Failed to allocate buffers: out of memory\n
+Failed to allocate frequency table \n
+Failed to allocate parameters\n
+Failed to allocate scratch buffers \n
 Failed to assign bool literal value
 Failed to convert KV3 to string; error: %s\n
 Failed to get symsrv indices\n
+Failed to initialize context\n
 Failed to parse initial ConVar '%s'[%d] from string '%s'\n
+Failed to select dictionary\n
 Failed to write
 Fatal Error
 February
@@ -3980,6 +4032,7 @@ HH:MM:SS.z
 HH:mm:ss
 HIGHDPI
 HOME
+HUF_writeCTable error \n
 Hammer/GameDefaultFarZ
 HammerMapLoader001
 HasExpandedResources
@@ -4175,13 +4228,19 @@ ImageUnload
 Import_GetICVarFactory
 InDefault
 Incomplete binary block: blob %i/%i, ret=%zx, input %u/%u\n
+Incomplete binary block: output %u/%u bytes, input %u/%u bytes, %s\n
 Incomplete binary block: output %u/%u bytes, input %u/%u bytes\n
+Incorrect accel\n
+Incorrect k\n
+Incorrect splitPoint\n
 Indicate to a test script that a checkpoint has been reached
 Indirect FDE pointer encoding is not supported\n
 Inflow_
 Inflow_Generic
 Inflow_Method
 InitMiniDumpReportOptions
+InitOnceBeginInitialize
+InitOnceComplete
 InitWin32ConsoleColorContext
 Initial CFA instructions advance location\n
 InitializeConditionVariable
@@ -4606,6 +4665,7 @@ Not enough data for compilation unit header\n
 Not enough data for compilation unit size\n
 Not enough data for line set header\n
 Not enough data for value
+Not enough memory \n
 Not enough string data for string table
 Notes: 
 November
@@ -4624,6 +4684,7 @@ OSTypesAreCompatible
 OVERRIDE_MINIDUMP_PATH
 October
 Offset
+Offset Code Frequencies : \n
 Ole32.dll
 OnCanceled
 OnFailedToPerform
@@ -4652,7 +4713,6 @@ Outflow_NPCUseScriptedAbility
 Outflow_Simultaneous
 OutputDebugStringA
 OverrideQuantizedFloatEncoderAlias
-P(YX
 P4_EXTRACT_CMD=p4.exe print -o %srcsrvtrg% -q "//%var3%#%var4%"\n
 P4_EXTRACT_TARGET=%targ%\%var2%\%fnbksl%(%var3%)\%var4%\%fnfile%(%var1%)\n
 PARTICLE_DEPTH_FEATHERING_OFF
@@ -5220,6 +5280,7 @@ RunThreadPoolPerFrameTests
 RunThreadPoolTests
 RunWithAlternateStack
 Running %s...\n
+S@ffffff,@
 SCHINESE
 SDL.window.create.flags
 SDL.window.create.height
@@ -5765,6 +5826,7 @@ Test_Wait
 Test_Wait: requires seconds parameter.
 Test_WaitForCheckPoint
 Test_WaitForCheckPoint <checkpoint name> [once]: requires checkpoint name.
+Testing on %u samples of total size %u\n
 Tests done, purging test memory...
 TextLayout_001
 The specific type '%s' cannot be persisted
@@ -5874,10 +5936,14 @@ ToolsStallMonitor_SetDisplayImageRGBA
 ToolsStallMonitor_SetMainThreadWindow
 ToolsStallMonitor_Shutdown
 Total logical processors: %u\n
+Total number of testing samples is %u and is invalid.\n
+Total number of training samples is %u and is invalid\n
+Total samples size is too large (%u MB), maximum size is %u MB\n
 Total virtual bytes: %s\n
 TracingFlags
 Trailing Data
 Trailing space on executable name! This will cause Application Verifier and ETW Heap tracing to fail!\n
+Training on %u samples of total size %u\n
 TransferMemory
 Transform
 TranslateMessage
@@ -5885,6 +5951,7 @@ TranslateStackInfo
 TrimRight
 Truncated data
 TryAcquireSRWLockExclusive
+Trying %u different sets of parameters\n
 Tuesday
 Two Bone
 Two KV3 format GUIDs with the same human-friendly name ('%s')
@@ -6490,6 +6557,52 @@ V_wcsnicmp_cch
 V_wcstod
 V_wcstoi64
 V_wcstoui64
+V_z3_cctx_ref_cdict
+V_z3_cctx_reset
+V_z3_cctx_reset_session
+V_z3_cctx_set_parameter
+V_z3_cctx_set_pledged_src_size
+V_z3_cjob_help
+V_z3_cjob_wait
+V_z3_compress
+V_z3_compress2
+V_z3_compress_bound
+V_z3_compress_stream2
+V_z3_compress_stream2_simple_args
+V_z3_compress_using_cdict
+V_z3_cpu_level
+V_z3_create_cctx
+V_z3_create_cdict
+V_z3_create_cjob
+V_z3_create_dctx
+V_z3_create_ddict
+V_z3_dctx_ref_ddict
+V_z3_dctx_reset_session
+V_z3_dctx_set_parameter
+V_z3_decompress
+V_z3_decompress_dctx
+V_z3_decompress_stream
+V_z3_decompress_stream_simple_args
+V_z3_decompress_using_ddict
+V_z3_estimate_dctx_size
+V_z3_estimate_ddict_size
+V_z3_estimate_dstream_size
+V_z3_estimate_dstream_size_from_frame
+V_z3_free_cctx
+V_z3_free_cdict
+V_z3_free_cjob
+V_z3_free_dctx
+V_z3_free_ddict
+V_z3_get_dict_id
+V_z3_get_dict_id_from_frame
+V_z3_get_error_code
+V_z3_get_error_name
+V_z3_get_frame_content_size
+V_z3_get_thread_dctx
+V_z3_is_error
+V_z3_train_dictionary
+V_z3_version_number
+V_z3_version_string
 ValidateStringFormatSpecifiers
 Value_Generic
 Valve.Source
@@ -6529,6 +6642,7 @@ WARNING: Path suffix '%s' cannot be prefixed with '%s'\n
 WARNING: Suffix '%s' is a current-drive-root path (has a leading slash), cannot be prefixed with '%s'. Is the leading slash intentional and necessary?\n
 WARNING: Suffix '%s' is a drive-relative path, cannot be prefixed with '%s'\n
 WARNING: Suffix '%s' is an absolute path, cannot be prefixed with '%s'\n
+WARNING: The maximum dictionary size %u is too large compared to the source size %u! size(source)/size(dictionary) = %f, but it should be >= 10! This may lead to a subpar dictionary! We recommend training on sources at least 10x, and preferably 100x the size of the dictionary! \n
 WARNING: Unable to build frame unwind table for FDE at 0x%x\n
 WARNING: Unable to copy '%s' into symbol cache at '%s', error %u\n
 WARNING: Unable to initialize verifier allocator\n
@@ -6552,6 +6666,7 @@ WaitForDebugEvent
 WaitForMultiple: %d exceeded maximum of %d\n
 WaitForMultipleObjects
 WaitForSingleObject
+WaitForSingleObjectEx
 WaitOnAddress
 WakeAllConditionVariable
 WakeByAddressAll
@@ -6651,7 +6766,7 @@ ZwSetTimerResolution
 \bin\win64
 \bin\win64\tools
 \gc.exe
-\n \n!\n"\n#\n$\n%\n&\n'\n(\n)\n*\n+\n,\n-\n.\n/\n0\n1\n2\n3\n4\n5\n6\n7\n8\n9\n:\n;\n<\n=\n>\n?\n@\ntier0.dll
+\n \n!\n"\n#\n$\n%\n&\n'\n(\n)\n*\n+\n,\n-\n.\n/\n0\n1\n2\n3\n4\n5\n6\n7\n8\n9\n:\n;\n<\n=\n>\n?\n@\nA\nB\nC\nD\nE\nF\nG\nH\nI\nJ\nK\nL\nM\nN\nO\nP\nQ\nR\nS\nT\nU\nV\nW\nX\nY\nZ\n[\n\\n]\n^\n_\n`\na\nb\nc\nd\ne\nf\ng\nh\ni\nj\nk\nl\nm\nn\ntier0.dll
 \n%.3f: Testing %d threads:\n
 \n%d total counted strings.
 \nAbortMessage({
@@ -6660,15 +6775,48 @@ ZwSetTimerResolution
 \nOS memory stats:\n
 \nThreadPoolTest: ===== RunThreadPoolPerFrame Tests =====\n
 \n\nCMiniDumpComment encountered an error while generating the comment
+\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\t\t\t\t\n\n\n
+\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\t\t\t\t\n\n\n\n
+\n\n\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\n\n\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
 \n\t\n\n\n\v\n\f\n\r\n
+\n\v\n\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\n\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\n\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\n\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\r%70s\r
+\r%79s\r
+\r%u%%       
 \sdktools\bin
 \sdktools\bin\win32
 \sdktools\bin\win64
 \src\devtools\bin\
 \sym
 \system32\
+\t\n\n\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\t\n\n\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\t\n\v\v\v\v\v\n\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\t\n\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\t\t\n\n\v\n\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\t\t\n\t\n\v\v\n\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\t\t\n\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\t\t\n\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\t\v\n\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\t\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
 \u must be followed by exactly 4 hex digits
 \u0000
+\v\v\v\t\v\v\v\t\v\v\v\n\v\v\v\n\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\v\v\v\v\v\v\v\n\n\n\n\n\n\v\n\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\v\v\v\v\v\v\v\v\v\n\n\n\n\n\n\v\n\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\v\v\v\v\v\v\v\v\v\n\n\n\n\v\n\n\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\v\v\v\v\v\v\v\v\v\v\v\v\n\n\v\n\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\n\n\n\n\n\n\n\n\v\v\v\v\v\v\v\v
+\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
 \v_dbghelp_home_linked
 \v_dbghelp_home_unlinked
 _%d_%02d%02d_%02d%02d%02d_%d
@@ -6879,6 +7027,7 @@ attributeAware
 auto
 auto_unragdoll_duration
 autoargs
+avx2
 bForceLookAtPath
 bKill
 bReacquireAfterBreak
@@ -6892,6 +7041,7 @@ bad file descriptor
 bad function call
 bad locale name
 bad message
+bad value for 
 base64_decode
 base64_encode
 bcrypt.dll
@@ -6900,6 +7050,7 @@ bin\win64\tier0.dll
 binary_auto
 binary_blob
 binary_lz4
+binary_z3
 binary_zstd
 blendamount
 block   
@@ -6943,6 +7094,7 @@ cantdie
 carry_type
 ceil
 center
+chain
 channels
 char
 char16_t
@@ -6978,9 +7130,11 @@ consoleonly
 const
 constrainedEventID
 construction virtual table for derived 
+content checksum mismatch
 content_assertion
 control_point
 coroutine.m_pStackHigh <= coroutinePrev.m_pStackHigh
+corrupt or not a z3 frame
 corrupted meta-data in thread-free list\n
 corrupted thread-free list (possibly due to a cross-thread double free)\n
 cosf
@@ -6998,6 +7152,7 @@ curve
 cvar list\n--------------\n
 cvarlist
 cvarlist: [ partial ]\n
+d=%u\n
 damage
 darwin
 darwin\
@@ -7013,8 +7168,6 @@ dbghelp virtual symbols
 dbghelp.dll
 dbghelp\10\dbgcore.dll
 dbghelp\10\dbghelp.dll
-dbghelp\8.1\dbghelp.dll
-dbghelp\8\dbghelp.dll
 dddd, MMMM dd, yyyy
 debris
 debug level : %d\n
@@ -7042,11 +7195,14 @@ deprecated_page_reset
 deprecated_segment_cache
 deprecated_segment_reset
 destination address required
+destination buffer too small
 destroy_on_exit
 detailed
 developer
 device or resource busy
 devonly
+dictBufferCapacity must be at least %u\n
+dictionary corrupt
 diff buff needs increase
 diff buffer overrun
 differences
@@ -7130,6 +7286,15 @@ failed to reserve %zu GiB huge pages\n
 failed to reserve %zu KiB memory\n
 failed\n
 false
+fast
+fast1
+fast2
+fast3
+fast4
+fast5
+fast6
+fast7
+ffffff
 file
 file exists
 file index mismatch\n
@@ -7167,6 +7332,9 @@ format
 format specifier requires numeric argument
 found at %s\n
 frame
+frame needs a dictionary
+frame needs another dictionary
+frame window larger than the decoder may keep
 frame_end
 free
 frexp
@@ -7231,6 +7399,7 @@ heap stats
 help
 help text
 help:  no cvar or command named %s\n
+high
 hljztL
 holdevent
 host unreachable
@@ -7252,14 +7421,20 @@ incorrect length check
 incremental_shapes
 inherit_owner_joints
 inity
+input size differs from the pledged size
+input too large
+input too large for the suffix finder
 int( %d = 0x%X )
 int16
 int32
 int64
 int8
 intdividebyzero
+internal error: bad match at 
+internal error: block overrun
 internal error: failed to visit all abandoned segments due to failure to acquire the OS visitor lock
 internal error: failed to visit all abandoned segments due to failure to acquire the visitor lock
+internal error: the parse does not reproduce the source
 interrupted
 intoverflow
 invalid
@@ -7275,11 +7450,17 @@ invalid fill character '{'
 invalid format specifier
 invalid format specifier for char
 invalid format string
+invalid hash bucket count
 invalid literal/length code
 invalid literal/lengths set
 invalid precision
 invalid seek
+invalid stof argument
+invalid stoi argument
 invalid stored block lengths
+invalid stoul argument
+invalid stoull argument
+invalid string position
 invalid string_view position
 invalid window size
 invalid_parameter
@@ -7291,12 +7472,14 @@ is_debris
 is_ragdoll
 item->next != nullptr
 jointWeightWeight
+k=%u\n
 kernel32.dll
 kernelbase.dll
 large_os_pages
 ldexp
 length
 lerp_curve
+libsais failed
 limit_os_alloc
 linked
 linux
@@ -7919,6 +8102,7 @@ mimalloc_
 min %s
 min_angle
 missing '}' in format string
+missing value for 
 mmaps
 model
 model_name
@@ -7968,7 +8152,6 @@ modf
 moredetailed
 moveto
 multiplayer_break
-n<!-- schema 
 nBits != 32
 nInterruptability
 nMax
@@ -7992,6 +8175,7 @@ next_element_id
 nexttoken
 no buffer space
 no child process
+no error
 no guard
 no link
 no lock available
@@ -8019,6 +8203,7 @@ not a stream
 not all freed
 not connected
 not enough memory
+not enough space to write RepOffsets \n
 not found
 not supported
 not using
@@ -8049,6 +8234,7 @@ origin_max_delta
 origin_relative
 os_tag
 osx*
+out of memory
 out-of-memory on OS allocation, try again... (attempt %lu, 0x%zx bytes, error code: 0x%x, address: %p, alignment: 0x%zx, flags: 0x%x)\n
 owner dead
 p,xj
@@ -8070,6 +8256,7 @@ pages
 panorama
 param
 param2
+parameter out of bound
 parent_bone
 particle
 particles/
@@ -8216,11 +8403,13 @@ sqrtf
 srv*
 srv*http:
 srv*https:
+sse4.2
 stack buffer overrun (/GS failure)
 start_frame
 start_scale
 start_time
 state not recoverable
+statistics ... \n
 std::
 std::allocator
 std::basic_iostream< char, std::char_traits< char > >
@@ -8233,9 +8422,13 @@ steam://openurl/
 steam://openurl_external/
 steam_api64.dll
 steamid64 %llu
+stof argument out of range
+stoi argument out of range
 stop_immediately
 stop_instantly
 stop_on_seq_change
+stoul argument out of range
+stoull argument out of range
 stream timeout
 string
 string pointer is null
@@ -8269,8 +8462,10 @@ testscript_debug
 text
 text file busy
 texturescale
+the CPU lacks the instructions this needs
 the arena size is too large (memory at %p with size %zu)\n
 the arena size is too small (memory at %p with size %zu)\n
+the segment group's suffix finder failed
 thin_element_threshold
 threads
 tier0
@@ -8328,6 +8523,7 @@ unknown header flags set
 unknown index type %u - 
 unknown module
 unmatched '}' in format string
+unordered_map/set too long
 unrecognized_severity
 unsigned __int128
 unsigned char
@@ -8336,6 +8532,8 @@ unsigned long
 unsigned long long
 unsigned short
 unspecified
+unsupported level
+unsupported parameter
 unwind_info
 update
 use_additional_offset
@@ -8481,6 +8679,9 @@ vtune
 wait
 wakeup job
 warning
+warning : ZSTD_compressBegin_usingCDict failed \n
+warning : could not compress sample size %u \n
+warning : pathological dataset : literals are not compressible : samples are noisy or too regular \n
 warning: unable to allocate hinted aligned OS memory (%zu bytes, error code: 0x%x, address: %p, alignment: %zu, flags: 0x%x)\n
 wchar_t
 weldPositionTolerance
@@ -8496,6 +8697,11 @@ wrong protocol type
 x86_64
 yaw_end
 yaw_start
+z3 compression on a KV3 binary older than v5
+z3: parse size
+z3: section size
+z3const
+z3text
 { lambda
 { parm#
 {unnamed type

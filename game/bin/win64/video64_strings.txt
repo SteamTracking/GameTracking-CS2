@@ -7188,7 +7188,6 @@ ffdhe3072
 ffdhe4096
 ffdhe6144
 ffdhe8192
-ffffff
 fflush
 fflush()
 field missing
@@ -9432,7 +9431,6 @@ othername
 othername error
 othername:<unsupported>
 othervr
-out of memory
 out_channel_layout
 out_sample_fmt
 out_sample_rate

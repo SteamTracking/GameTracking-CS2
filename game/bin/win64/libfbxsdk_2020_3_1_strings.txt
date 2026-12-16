@@ -1037,7 +1037,6 @@ $UCSYDIR\n
 .?AVZeroScaleExc@fbxsdk_Imath_2_5@@
 .?AVbad_weak_ptr@std@@
 .?AVcodecvt_base@std@@
-.?AVinvalid_argument@std@@
 .?AVnoncopyable@fbxsdk_v12@Util@Alembic@@
 .?AVoverflow_error@std@@
 .?AVregex_error@std@@
@@ -1316,7 +1315,6 @@ $UCSYDIR\n
 > on light "
 > on light element "
 >%s</name>\n
-?333333
 ?? Unknown error ??\n
 ??$EvaluateValue@C@FbxProperty@fbxsdk@@QEAACAEBVFbxTime@1@_N@Z
 ??$EvaluateValue@E@FbxProperty@fbxsdk@@QEAAEAEBVFbxTime@1@_N@Z

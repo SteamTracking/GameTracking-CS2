@@ -2421,7 +2421,6 @@ exit_if_blocked
 facing
 fade
 fade_type
-fast
 field
 field_name
 field_override

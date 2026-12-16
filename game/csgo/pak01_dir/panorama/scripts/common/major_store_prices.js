@@ -55,7 +55,7 @@ var MajorStorePrices;
     function _RandomInt(max) {
         return Math.floor(Math.random() * (max + 1));
     }
-    function _Shuffle(aItems) {
+    function Shuffle(aItems) {
         const aShuffled = aItems.slice();
         for (let top = aShuffled.length - 1; top > 0; --top) {
             const j = _RandomInt(top);
@@ -63,6 +63,7 @@ var MajorStorePrices;
         }
         return aShuffled;
     }
+    MajorStorePrices.Shuffle = Shuffle;
     function _ToStickerItemIds(aStickerIds) {
         const defidxSticker = InventoryAPI.GetItemDefinitionIndexFromDefinitionName('sticker');
         return aStickerIds.map(id => InventoryAPI.GetFauxItemIDFromDefAndPaintIndex(defidxSticker, id));
@@ -71,31 +72,44 @@ var MajorStorePrices;
         return aItemIds.reduce((best, id) => InventoryAPI.GetItemRarity(id) > InventoryAPI.GetItemRarity(best) ? id : best);
     }
     function GetTopTeams() {
-        return _Shuffle(g_ActiveTournamentTeams.slice(0, TOP_TEAM_COUNT));
+        return Shuffle(g_ActiveTournamentTeams.slice(0, TOP_TEAM_COUNT));
     }
     MajorStorePrices.GetTopTeams = GetTopTeams;
     function GetTeamGoldSticker(team) {
         return team.stickerids.length > 0 ? _Rarest(_ToStickerItemIds(team.stickerids)) : '';
     }
     MajorStorePrices.GetTeamGoldSticker = GetTeamGoldSticker;
+    function _PickFinish(aStickerIds, nMinRarity) {
+        const aItemIds = _ToStickerItemIds(aStickerIds).filter(id => InventoryAPI.GetItemRarity(id) >= nMinRarity);
+        return aItemIds.length > 0 ? aItemIds[_RandomInt(aItemIds.length - 1)] : '';
+    }
     function PickPlayerStickers(team, nCount) {
-        return _Shuffle(team.players.filter(player => player.stickerids.length > 0))
+        return Shuffle(team.players.filter(player => player.stickerids.length > 0))
             .slice(0, nCount)
-            .map(player => _ToStickerItemIds(player.stickerids)[_RandomInt(player.stickerids.length - 1)]);
+            .map(player => _PickFinish(player.stickerids, 0));
     }
     MajorStorePrices.PickPlayerStickers = PickPlayerStickers;
-    function PickTeamSticker(team, bRarest) {
+    function PickTeamSticker(team, nMinRarity) {
         const aSets = [team.stickerids, ...team.players.map(player => player.stickerids)].filter(ids => ids.length > 0);
         if (aSets.length === 0) {
             return '';
         }
-        const aItemIds = _ToStickerItemIds(aSets[_RandomInt(aSets.length - 1)]);
-        if (bRarest) {
-            return _Rarest(aItemIds);
-        }
-        return aItemIds[_RandomInt(aItemIds.length - 1)];
+        return _PickFinish(aSets[_RandomInt(aSets.length - 1)], nMinRarity);
     }
     MajorStorePrices.PickTeamSticker = PickTeamSticker;
+    function _ChampionPlayers() {
+        return g_ActiveTournamentTeams.flatMap(team => team.champions).filter(player => player.stickerids.length > 0);
+    }
+    function HasChampionStickers() {
+        return g_ActiveTournamentInfo.itemid_champion_stickers > 0 && _ChampionPlayers().length > 0;
+    }
+    MajorStorePrices.HasChampionStickers = HasChampionStickers;
+    function PickChampionStickers(nCount, nMinRarity) {
+        return Shuffle(_ChampionPlayers())
+            .slice(0, nCount)
+            .map(player => _PickFinish(player.stickerids, nMinRarity));
+    }
+    MajorStorePrices.PickChampionStickers = PickChampionStickers;
     function GetStoreStickerItemIds() {
         const defidxSticker = InventoryAPI.GetItemDefinitionIndexFromDefinitionName('sticker');
         const aRawIds = [

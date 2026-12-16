@@ -31,7 +31,10 @@
 			<Panel class="mainmenu-xpshop-itemtile" hittest="false">
 				<Image id="id-item-set-image" class="mainmenu-xpshop-itemtile__set-image" textureheight="180" texturewidth="-1" />
 				<ItemImage id="id-item-image" class="mainmenu-xpshop-itemtile-image" scaling="stretch-to-fit-x-preserve-aspect" textureheight="-1" texturewidth="240" hittest="false" />
-				<Label class="xpshop__item-tile__new-tag stratum-medium-italic" html="true" text="#Store_Price_New" hittest="false" />
+				<Panel class="mainmenu-xpshop-itemtile__tags" hittest="false">
+					<Label class="xpshop__item-tile__new-tag mainmenu-xpshop-itemtile__new-tag stratum-medium-italic" html="true" text="#Store_Price_New" hittest="false" />
+					<Label class="xpshop__item-tile__new-tag mainmenu-xpshop-itemtile__limited-tag stratum-medium-italic" html="true" text="{s:limitedtimeleft}" hittest="false" />
+				</Panel>
 			</Panel>
 		</snippet>
 	</snippets>
@@ -42,7 +45,6 @@
 			<Panel class="mini-store-separator" />
 		</Panel>
 		<Panel class="mainmenu-xphop-tile__title-container">
-			<Label id="id-new-item-tag" class="xpshop__item-tile__new-tag stratum-medium-italic hide" text="#xpshop_new_items:f" />
 			<Label id="id-xpshop-title" class="stratum-medium-condensed mainmenu-xphop-tile__title" text="#store_tab_xpshop" />
 		</Panel>
 		<Button id="id-btn-open-xpshop" class="mainmenu-xpshop-tile__btn" hittest="true" acceptsfocus="true">

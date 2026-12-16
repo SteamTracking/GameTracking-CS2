@@ -221,7 +221,6 @@ directional_irradiance_sh2_g
 directional_irradiance_sh2_r
 ekv_%08x
 entity_lump_spew %s %s
-fast
 irradiance
 keyValues3Data
 kv 0x%p AddRef refcount == %d\n

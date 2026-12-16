@@ -793,7 +793,6 @@ $@(2.(0f6(:b@
 .?AVexception@container@boost@@
 .?AVexception@detail@nlohmann@@
 .?AVformat_error@v10@fmt@@
-.?AVinvalid_argument@std@@
 .?AVinvalid_iterator@detail@nlohmann@@
 .?AVlength_error@container@boost@@
 .?AVother_error@detail@nlohmann@@
@@ -5939,7 +5938,6 @@ f128.
 f2fp
 fadd
 false literal
-fast
 fast_distance
 fast_length
 fast_normalize
@@ -6226,9 +6224,6 @@ invalid redefinition of function '
 invalid regular expression
 invalid repetition count(s)
 invalid shufflevector operands
-invalid stoi argument
-invalid stoul argument
-invalid stoull argument
 invalid string: '\u' must be followed by 4 hex digits
 invalid string: control character U+0000 (NUL) must be escaped to \u0000
 invalid string: control character U+0001 (SOH) must be escaped to \u0001
@@ -11656,7 +11651,6 @@ ound.ftz.f
 ound.r
 oundsat
 oundscheck
-out of memory
 out_of_range
 ove.double
 overflow mode
@@ -12160,15 +12154,12 @@ std::ostream
 std::string
 step
 stnan
-stoi argument out of range
 storage class
 store
 store cache control
 store operand must be a first class value
 store operand must be a pointer
 stored value and pointer type do not match
-stoul argument out of range
-stoull argument out of range
 stri
 string literal
 strongarm

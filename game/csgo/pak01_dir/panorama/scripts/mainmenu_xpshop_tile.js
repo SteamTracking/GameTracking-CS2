@@ -36,6 +36,7 @@ var MainMenuXpShop;
             _MakeStoreItemTiles(_GetItemsForDisplay());
             m_displayStarted = true;
         }
+        _UpdateTileTags();
         _m_XpShopPanel.SetHasClass('hidden', false);
     }
     function _ShouldShow() {
@@ -126,11 +127,29 @@ var MainMenuXpShop;
             elUpsell.FindChildInLayoutFile('id-upsell-pass-image').itemid = m_passId;
         }
     }
+    function _UpdateTileTag(elTile) {
+        const limited_until = elTile.Data().limited_until;
+        if (!limited_until) {
+            elTile.SwitchClass('tag', elTile.Data().is_new ? 'tag-new' : '');
+            return;
+        }
+        let numDaysRemaining = StoreAPI.GetSecondsUntilTimestamp(parseInt(limited_until));
+        numDaysRemaining = Math.floor(numDaysRemaining / (24 * 3600));
+        elTile.SetDialogVariableInt('daysremaining', numDaysRemaining);
+        const strTimer = '#SFUI_Store_Offer_Short_Days_Remaining' +
+            ((numDaysRemaining > 0) ? '' : '_last') +
+            (elTile.Data().bidding_cycle ? '_bid:f' : '_claim:f');
+        elTile.SetDialogVariable('limitedtimeleft', $.Localize(strTimer, elTile));
+        elTile.SwitchClass('tag', 'tag-limited');
+    }
+    function _UpdateTileTags() {
+        const elCarousel = $.GetContextPanel().FindChildInLayoutFile('id-mainmenu-xpshop-carousel');
+        elCarousel.Children().forEach(elTile => _UpdateTileTag(elTile));
+    }
     let m_tilePreviouslyUpdated = null;
     function _GetItemsForDisplay() {
         let nCount = MissionsAPI.GetSeasonalOperationRedeemableGoodsCount(m_nTrack);
         let aXpShopItems = [];
-        let nNewItemCount = 0;
         if (nCount < 1) {
             return [];
         }
@@ -138,37 +157,30 @@ var MainMenuXpShop;
             const ShopEntry = {
                 item_name: MissionsAPI.GetSeasonalOperationRedeemableGoodsSchema(m_nTrack, i, 'item_name'),
                 lootlist: [],
-                ui_show_new_tag: MissionsAPI.GetSeasonalOperationRedeemableGoodsSchema(m_nTrack, i, 'ui_show_new_tag')
+                ui_show_new_tag: MissionsAPI.GetSeasonalOperationRedeemableGoodsSchema(m_nTrack, i, 'ui_show_new_tag'),
+                limited_until: MissionsAPI.GetSeasonalOperationRedeemableGoodsSchema(m_nTrack, i, 'limited_until'),
+                bidding_cycle: MissionsAPI.GetSeasonalOperationRedeemableGoodsSchema(m_nTrack, i, 'bidding_cycle')
             };
             const isNew = XpShop.ShouldShowNewTagForShopEntry(ShopEntry);
-            nNewItemCount = isNew ? nNewItemCount++ : nNewItemCount;
             _GetLootListForReward(ShopEntry.item_name).forEach(itemId => {
                 aXpShopItems.push({
                     item_name: InventoryAPI.GetItemName(itemId),
                     itemId: itemId,
-                    ui_show_new_tag: isNew
+                    ui_show_new_tag: isNew,
+                    limited_until: ShopEntry.limited_until,
+                    bidding_cycle: ShopEntry.bidding_cycle
                 });
             });
         }
-        const newItems = aXpShopItems.filter(item => item.ui_show_new_tag);
-        const oldItems = aXpShopItems.filter(item => !item.ui_show_new_tag);
+        const limitedItems = aXpShopItems.filter(item => item.limited_until);
+        const newItems = aXpShopItems.filter(item => !item.limited_until && item.ui_show_new_tag);
+        const oldItems = aXpShopItems.filter(item => !item.limited_until && !item.ui_show_new_tag);
         const numItemsInCarousel = 12;
-        let aShuffleItems = [];
-        if (newItems.length > 0) {
-            const nMaxNewItems = Math.round(.6 * numItemsInCarousel);
-            const sampleSize = Math.min(newItems.length, nMaxNewItems);
-            aShuffleItems = _GetRandomSample([..._GetRandomSample(newItems, sampleSize), ..._GetRandomSample(oldItems, numItemsInCarousel - sampleSize)], numItemsInCarousel);
-            aShuffleItems.sort((a, b) => {
-                if (a.ui_show_new_tag && !b.ui_show_new_tag)
-                    return -1;
-                if (!a.ui_show_new_tag && b.ui_show_new_tag)
-                    return 1;
-                return 0;
-            });
-        }
-        else {
-            aShuffleItems = _GetRandomSample(oldItems, numItemsInCarousel);
-        }
+        const nMaxFeaturedItems = Math.round(.6 * numItemsInCarousel);
+        const aLimited = _GetRandomSample(limitedItems, nMaxFeaturedItems);
+        const aNew = _GetRandomSample(newItems, nMaxFeaturedItems - aLimited.length);
+        const aOld = _GetRandomSample(oldItems, numItemsInCarousel - aLimited.length - aNew.length);
+        const aShuffleItems = [...aLimited, ...aNew, ...aOld];
         return aShuffleItems;
     }
     function _GetRandomSample(items, sampleSize = 10) {
@@ -213,7 +225,9 @@ var MainMenuXpShop;
                 IconUtil.SetupFallbackItemSetIcon(SetImage, setName);
                 IconUtil.SetItemSetSVGImage(SetImage, setName);
             }
-            elTile.SetHasClass('new', aItemsList[i].ui_show_new_tag);
+            elTile.Data().is_new = aItemsList[i].ui_show_new_tag;
+            elTile.Data().limited_until = aItemsList[i].limited_until;
+            elTile.Data().bidding_cycle = aItemsList[i].bidding_cycle;
         }
     }
     function _UpdateTile() {

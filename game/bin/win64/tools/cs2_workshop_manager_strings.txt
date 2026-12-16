@@ -5777,7 +5777,6 @@ otherRevInfoFormat
 othername
 othername error
 othername:<unsupported>
-out of memory
 p is not prime
 p not prime
 p.char_two

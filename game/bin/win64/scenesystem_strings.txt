@@ -5712,7 +5712,6 @@ fallback-script
 far_blue
 far_green
 far_red
-fast
 ffF@
 fff?
 figuredash

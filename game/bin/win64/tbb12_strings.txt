@@ -22,7 +22,6 @@
 .?AVcontrol_storage@r1@detail@tbb@@
 .?AVdelegate_base@d1@detail@tbb@@
 .?AVdelegated_task@r1@detail@tbb@@
-.?AVinvalid_argument@std@@
 .?AVlifetime_control@r1@detail@tbb@@
 .?AVmarket@r1@detail@tbb@@
 .?AVmissing_wait@r1@detail@tbb@@

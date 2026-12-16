@@ -844,7 +844,6 @@ number
 oblique
 omega
 otlayout:
-out of memory
 out of memory; cannot add cache directory %s
 out of memory; cannot add directory %s
 out of memory; cannot add pattern %s

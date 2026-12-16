@@ -26,7 +26,7 @@ var SelectItemForCapability;
         $.DispatchEvent('CapabilityPopupIsOpen', true);
         _m_cp.FindChildInLayoutFile('id-initial-item-image').itemid = SelectItemForCapability.oCapabilityInfo.initialItemId;
         _m_elItemList.SetHasClass('inv-multi-select-allow', SelectItemForCapability.oCapabilityInfo.bIsMultiSelect);
-        _m_cp.SetDialogVariable('item-name', InventoryAPI.GetItemName(SelectItemForCapability.oCapabilityInfo.initialItemId));
+        _m_cp.SetDialogVariable('item-name', InventoryAPI.GetItemNameUncustomized(SelectItemForCapability.oCapabilityInfo.initialItemId));
         _SetTitle();
         let elDropDownParent = _m_cp.FindChildInLayoutFile('id-dropdown-container');
         _AddSortDropdownToNavBar(elDropDownParent);

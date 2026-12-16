@@ -198,8 +198,8 @@ $Globals
 *** Feature source "%s" on bool variable "%s" must stay in the range 0..1!\n
 *** Feature source "%s" on variable "%s" can only be set to an int, bool or float!\n
 *** Unknown source "%s" on variable "%s"!\n
-*** VfxReadAndPrepForDynamicShaderCompileMaterialEditor(1277): Error opening file "%s"!\n\n
-*** VfxReadAndPrepForDynamicShaderCompileMaterialEditor(1287): Error masking unused parts for "%s"!\n\n
+*** VfxReadAndPrepForDynamicShaderCompileMaterialEditor(1278): Error opening file "%s"!\n\n
+*** VfxReadAndPrepForDynamicShaderCompileMaterialEditor(1288): Error masking unused parts for "%s"!\n\n
 ***Error! Variable %s is not an input texture\n
 *.vshadercache
 .?AUID3DInclude@@

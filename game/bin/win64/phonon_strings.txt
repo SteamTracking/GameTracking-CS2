@@ -3929,7 +3929,6 @@ audioSettings->frameSize
 audioSettings->samplingRate
 avx10.1-256
 avx10.1-512
-avx2
 avx2::BVH4ColliderUserGeom
 avx2::BVH4InstanceArrayIntersector1
 avx2::BVH4InstanceArrayIntersector4Chunk
@@ -4632,7 +4631,6 @@ error: more roots than expected\n
 f %d %d %d\n
 f16c
 factorize
-fast
 fast_allocator_regression_test
 fatbvh
 fatbvh accelerator can cause stack overflow for this scene, try using bvh instead
@@ -5837,7 +5835,6 @@ oriented_disc
 oriented_hermite_curve
 oriented_linear_curve
 other
-out of memory
 out->data
 out->data[iChannel][out->numSamples - 1]
 out->numChannels
@@ -6294,7 +6291,6 @@ sse2::QBVH4Triangle4iIntersector1Pluecker
 sse3
 sse4
 sse4.1
-sse4.2
 sse41
 sse42
 sse42::BVH4InstanceArrayIntersector1

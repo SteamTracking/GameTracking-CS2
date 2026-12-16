@@ -1515,6 +1515,7 @@
 #SFUI_SessionError_Migrate
 #SFUI_SessionError_NotAvailable
 #SFUI_SessionError_SteamServersDisconnected
+#SFUI_SessionError_Unknown
 #SFUI_Settings_2X_MSAA
 #SFUI_Settings_4X_MSAA
 #SFUI_Settings_8X_MSAA
@@ -1816,6 +1817,7 @@ $KeychainSeed
 $PQ%u
 $PremierSeasonBand5Color
 $PremierSeasonGold
+$SLD
 $bone_bind_space_pos$bone_name
 $bone_upvector$bone_name
 $ent_abs_velocity
@@ -10727,7 +10729,6 @@ $taser_charge
 ?referer=csgo_client&steamID=%llu
 @USRLOCAL{pet}
 @fff>fff>fff>fff>
-@ffffff
 @icon_camera
 @icon_character
 @icon_gloves
@@ -15085,7 +15086,7 @@ Copy text to Clipboard
 CopyDepth
 CopyDepthNoCharacters
 CopyGameBackground
-CopyImageFileToClipboard
+CopyPetPhotoToClipboard
 CopySelectedLabelText
 CopySelectedLabelText()
 CopyStringToClipboard
@@ -16830,7 +16831,6 @@ FindChildrenWithAttributeTraverse
 FindChildrenWithClassTraverse
 FindCriterionIndex
 FindDropDownMenuChild
-FindFiles
 FindLongestStringForLocVariable
 FindMatchByID
 FindPanelInThisOrParentLayoutFile
@@ -18333,6 +18333,8 @@ HasInsufficientPagefile
 HasLowAvailableVirtualMemory
 HasOngoingMatch
 HasOption
+HasPetBook
+HasPetPhoto
 HasPrestige
 Hash Algorithm: 
 Hashes don't cover entire file?  (Weird, probably a bug or bad file.)
@@ -19293,6 +19295,8 @@ ListPanel.SelectedOutOfFocusBgColor
 ListPanel.SelectedTextColor
 ListPanel.TextBgColor
 ListPanel.TextColor
+ListPetBookPhotos
+ListPetLibraryPhotos
 ListSelectionFgColor
 ListenForClassAdded
 ListenForClassRemoved
@@ -20317,6 +20321,7 @@ OpenInventory
 OpenInviteFriends
 OpenMic
 OpenMutexA
+OpenPetPhotoFolder
 OpenPlayMenu
 OpenSSL 1.0.2j  26 Sep 2016
 OpenSSL CMAC method
@@ -20365,7 +20370,6 @@ Original Contact Point
 Original entries:\n
 OriginalRawFileData
 OriginalRawFileName
-OsOpenFileOrFolder
 Ostrich
 Other Hitgroups To Destroy When Fully Destructed
 Other side turn... waiting...\n
@@ -22597,6 +22601,7 @@ ServerForcingTeamJoin
 ServerReserved
 ServerSessionID
 ServerViewAngleChangeSystem
+Session update error: %s\n
 SessionCommand
 SessionID
 Set Active
@@ -24958,8 +24963,7 @@ Wrapper
 Wrapper class over g_pDebugOverlay instance
 Write Cached Pose
 Write error at scanline %lu
-WriteCompositionLayerJPEG
-WriteCompositionLayerPNG
+WritePetPhoto
 WriteSmokeDepth
 WriteSteamRemoteStorageFileAsync failed due to missing ISteamRemoteStorage pointer!\n
 WriteSteamRemoteStorageFileAsync( "%s" ) -> at %.3f\n
@@ -28678,7 +28682,6 @@ fan_shield
 fantoken
 farPlane
 farz_override
-fast
 fatal
 fatdemo.proto
 faux_
@@ -32609,7 +32612,6 @@ othername
 othername error
 othername:<unsupported>
 otter
-out of memory
 outbound
 outline
 outofdate

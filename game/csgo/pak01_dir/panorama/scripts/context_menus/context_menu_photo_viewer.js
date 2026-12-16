@@ -10,25 +10,19 @@ var PhotoViewerContextMenu;
             return;
         }
         elImage.SetImageFromFile(strSrc);
-        const strPath = elPanel.GetAttributeString('path', '');
-        const strPathID = elPanel.GetAttributeString('pathid', '');
-        const bFile = strPath !== '' && strPathID !== '';
-        const nSlash = strPath.lastIndexOf('/');
-        const strFolder = (nSlash < 0) ? '' : strPath.substring(0, nSlash);
+        const strPetKey = elPanel.GetAttributeString('petkey', '');
+        const strFileName = elPanel.GetAttributeString('filename', '');
+        const bFile = strPetKey !== '' && strFileName !== '';
         const elCopyBtn = elPanel.FindChildInLayoutFile('photo-viewer-copy');
         elCopyBtn.visible = bFile;
         elCopyBtn.SetPanelEvent('onmouseover', () => { UiToolkitAPI.ShowTextTooltip('photo-viewer-copy', '#pet_photo_viewer_copy'); });
         elCopyBtn.SetPanelEvent('onmouseout', () => { UiToolkitAPI.HideTextTooltip(); });
-        elCopyBtn.SetPanelEvent('onactivate', () => {
-            SteamOverlayAPI.CopyImageFileToClipboard(strPath, strPathID);
-        });
+        elCopyBtn.SetPanelEvent('onactivate', () => { GameInterfaceAPI.CopyPetPhotoToClipboard(strPetKey, strFileName); });
         const elOpenBtn = elPanel.FindChildInLayoutFile('photo-viewer-open');
         elOpenBtn.visible = bFile;
         elOpenBtn.SetPanelEvent('onmouseover', () => { UiToolkitAPI.ShowTextTooltip('photo-viewer-open', '#pet_photo_viewer_folder'); });
         elOpenBtn.SetPanelEvent('onmouseout', () => { UiToolkitAPI.HideTextTooltip(); });
-        elOpenBtn.SetPanelEvent('onactivate', () => {
-            GameInterfaceAPI.OsOpenFileOrFolder(strFolder, strPathID);
-        });
+        elOpenBtn.SetPanelEvent('onactivate', () => { GameInterfaceAPI.OpenPetPhotoFolder(strPetKey); });
     }
     PhotoViewerContextMenu.Init = Init;
 })(PhotoViewerContextMenu || (PhotoViewerContextMenu = {}));

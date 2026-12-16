@@ -8,6 +8,7 @@
 @define major-store-control-radius: 22px;
 @define major-store-tile-width: 220px;
 @define major-store-tile-height: 200px;
+@define major-store-champions-width: 1104px;
 @define major-store-featured-tile-width: 335px;
 @define major-store-featured-tile-height: 286px;
 @define major-store-grid-tile-width: 220px;
@@ -398,6 +399,18 @@ TextEntry Label
 	margin: 0px;
 }
 
+.popup-major-store__nav-bar .popup-major-store__nav-bar-content .popup-major-store__nav-tab .popup-major-store__nav-tab__new
+{
+	font-family: Stratum2 Medium Italic, 'Arial Unicode MS';
+	font-size: 10px;
+	padding: 1px 3px;
+	margin-right: 6px;
+	vertical-align: center;
+	background-color: gradient( linear, 0% 0%, 100% 0%, from( rgb(177, 69, 204) ), to( rgb(145, 10, 179) ) );
+	box-shadow: fill #000000af 0px 1px 6px 0px;
+	border-radius: 2px;
+}
+
 .popup-major-store__nav-bar .popup-major-store__nav-bar-content .popup-major-store__nav-tab:hover
 {
 	background-color: major-accent-hover-color;
@@ -633,6 +646,11 @@ TextEntry Label
 .popup-major-store__content.wide
 {
 	max-width: 100%;
+}
+
+.popup-major-store__content.champions
+{
+	max-width: major-store-champions-width;
 }
 
 .popup-major-store__content.hidden

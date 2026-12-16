@@ -3722,9 +3722,7 @@ emptyanimwithnoeffect
 exp2
 expression_type
 fSpeedScale
-fast
 fetched: %s : %.3f\n
-ffffff
 field_name
 flDegrees
 flDuration

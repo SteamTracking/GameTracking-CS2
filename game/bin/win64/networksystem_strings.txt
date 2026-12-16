@@ -668,6 +668,7 @@ PlusOne
 PlusThree
 PlusTwo
 Polymorphic
+Polymorphic serializer %s version %d is missing from the source serializers\n
 PopAllButOnePlusN
 PopAllButOnePlusNPack3Bits
 PopAllButOnePlusNPack6Bits
@@ -834,6 +835,7 @@ Writing %d bits for path %s of serializer %s entity %d, this will fail to parse\
 [Group]
 [Name]
 [context entity 0x%p]
+[ent %d] Decode path %s has negative array index %d for %s::%s.  Rejecting the rest of the entity.\n
 [ent %d] Decode path %s has polymorphic type id %u for pointer %s::%s [%d], which has %d types.  Rejecting the rest of the entity.\n
 [ent %d] Decode path %s is %d deep under array of primitives %s::%s [%d], expected exactly one level (the element index).  Rejecting the rest of the entity.\n
 [ent %d] Decode path %s is %d deep under primitive field %s::%s [%d], expected to end at the field.  Rejecting the rest of the entity.\n

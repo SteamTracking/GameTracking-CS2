@@ -3,6 +3,7 @@
 /// <reference path="common/iteminfo.ts" />
 /// <reference path="common/tint_spray_icon.ts" />
 /// <reference path="popups/popup_inspect_shared.ts" />
+/// <reference                                  
 var InspectModelImage;
 (function (InspectModelImage) {
     let m_elPanel = null;

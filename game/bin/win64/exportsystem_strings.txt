@@ -1976,7 +1976,6 @@ fadeIn
 fadeOut
 falloff_left
 falloff_right
-fast
 fast_strobe
 fbx2dmx
 fetched: %s : %.3f\n

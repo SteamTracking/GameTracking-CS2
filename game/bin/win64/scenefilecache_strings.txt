@@ -940,7 +940,6 @@ external_graph_choreo_a
 eye_ramp
 faceposer
 faceposermodel
-fast
 firetrigger
 flc_columns
 flc_count

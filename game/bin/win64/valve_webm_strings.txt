@@ -111,15 +111,11 @@ $*059=@@"%(+.1468:<=@@@@!#$&()+,-/02345789:;<<=>@@@@@@@@!"##$%&'(()*+,,,-.//0123
 >a25>x*
 >png
 >yqr
-?333333
 ?KI2G%
-?ffffff
-@333333
 @333333Q@
 @@@@@@@@@@@@@@@@8
 @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
 @J4+G
-@ffffff
 @rCe
 A stream must start with a complete key frame
 AAAAAAAAAAAAAAAAFailed to allocate cm->cur_frame->mvs

@@ -153,12 +153,12 @@
 (CRITICAL ERROR): %s
 (ERROR): %s
 (Missing Content File)
-*** CVfx::StartupSanityCheck(7445): Programmer Error! The order of VfxVariableSourceType_t does not match s_shaderVariableSource!\n
+*** CVfx::StartupSanityCheck(7556): Programmer Error! The order of VfxVariableSourceType_t does not match s_shaderVariableSource!\n
 *** Error masking unused parts! Equal sign not found after token "%s"! (line %d)\n
-*** VfxPopulateSourceCache(1209): Error opening file "%s"!\n\n
-*** VfxPopulateSourceCache(1217): Error opening file "%s"!\n\n
-*** VfxReadAndPrepForCrc(1369): Source cache incomplete, file "%s" missing!\n\n
-*** VfxReadAndPrepForCrc(1381): Error masking unused parts for "%s"!\n\n
+*** VfxPopulateSourceCache(1210): Error opening file "%s"!\n\n
+*** VfxPopulateSourceCache(1218): Error opening file "%s"!\n\n
+*** VfxReadAndPrepForCrc(1370): Source cache incomplete, file "%s" missing!\n\n
+*** VfxReadAndPrepForCrc(1382): Error masking unused parts for "%s"!\n\n
 , Refs #%d / 
 - Scripted Sequence: 
 ---- Compile Output ----<font size=-1><pre>\n
@@ -5423,10 +5423,10 @@ CUtlLeanVectorImpl<class CUtlLeanVectorBase<struct CUtlHashMap<class CUtlString,
 CUtlLeanVectorImpl<class CUtlLeanVectorBase<struct CUtlMemoryBlockAllocator<class CVfxStaticComboData,class CMemAllocAllocator>::MemPage_t,int,class CMemAllocAllocator>,struct CUtlMemoryBlockAllocator<class CVfxStaticComboData,class CMemAllocAllocator>::MemPage_t,int>::EnsureUnusedCapacity
 CUtlMemoryBlockAllocator<class CVfxStaticComboData,class CMemAllocAllocator>::AddPage
 CUtlSortVector<class CDmxAttribute *,class CDmxAttributeLess,class CUtlVector<class CDmxAttribute *,int,class CUtlVectorMemory_Growable<class CDmxAttribute *,int,0> > >::Find
-CVfx::CreateFromVcs(8164): Error opening file %s\n
-CVfx::CreateFromVcs(8197): VCS3 %s Load Failure: %s\n
-CVfx::CreateFromVcs(8210): VCS3 %s Load Failure: %s\n
-CVfx::CreateFromVcs(8239): VCS %s Unserialize hit EOF\n
+CVfx::CreateFromVcs(8275): Error opening file %s\n
+CVfx::CreateFromVcs(8308): VCS3 %s Load Failure: %s\n
+CVfx::CreateFromVcs(8321): VCS3 %s Load Failure: %s\n
+CVfx::CreateFromVcs(8350): VCS %s Unserialize hit EOF\n
 CVfx::ParseResourceFileHeader
 Camera clearance distance parameter is invalid!
 Camera only parameter is invalid!

@@ -139,7 +139,6 @@ can't force demo version '%s', no such version name\n
 compressedtangentframe
 curvature
 f_test
-fast
 footstep_modifier
 forcing demo version '%s' : %s\n
 host.dll

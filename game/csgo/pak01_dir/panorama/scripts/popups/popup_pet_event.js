@@ -65,7 +65,7 @@ var PopupPetEvent;
         if (!strPetId) {
             return '';
         }
-        return GameInterfaceAPI.FindFiles('pet/' + strPetId + '/book/pet.bin', 'USRLOCAL').length > 0 ? strPetId : '';
+        return GameInterfaceAPI.HasPetBook(strPetId) ? strPetId : '';
     }
     function _EventPetBookId() {
         return _PetBookId(_m_cp.GetAttributeString('ack_exp_pet_id', '')) || _PetBookId(InventoryAPI.GetPetItemID());

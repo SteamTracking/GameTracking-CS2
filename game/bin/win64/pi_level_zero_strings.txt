@@ -281,7 +281,6 @@
 .?AVUSMMemoryProviderBase@@
 .?AVUsmAllocationException@@
 .?AV_System_error_category@std@@
-.?AVinvalid_argument@std@@
 .P6AXPEAUumf_memory_provider_t@@@Z
 .rdata$CastGuardVftablesA
 .rdata$CastGuardVftablesC
@@ -885,7 +884,6 @@ insertBarrierIntoCmdList(CmdLists[0], _ur_ze_event_list_t{}, *Event, IsInternal)
 insertBarrierIntoCmdList(CmdLists[I], _ur_ze_event_list_t{}, EventWaitVector[I], true )
 insertBarrierIntoCmdList(ConvergenceCmdList, BaseWaitList, *Event, IsInternal)
 insertStartBarrierIfDiscardEventsMode(CommandList)
-invalid stoi argument
 level
 malloc
 memchr
@@ -1078,7 +1076,6 @@ spir64_gen
 spir64_x86_64
 stderr
 stdout
-stoi argument out of range
 strcmp
 strncmp
 strncpy

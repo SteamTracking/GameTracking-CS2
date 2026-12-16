@@ -1245,7 +1245,6 @@
 : integer expected
 ================================================================================
 > using 
-?333333
 ??0?$basic_ios@DU?$char_traits@D@std@@@std@@IEAA@XZ
 ??0?$basic_iostream@DU?$char_traits@D@std@@@std@@QEAA@PEAV?$basic_streambuf@DU?$char_traits@D@std@@@1@@Z
 ??0?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAA@PEAV?$basic_streambuf@DU?$char_traits@D@std@@@1@_N@Z
@@ -1472,7 +1471,6 @@ api-ms-win-crt-string-l1-1-0.dll
 at least one topology has to exist
 atof
 atoi
-avx2
 avx2::BVH4ColliderUserGeom
 avx2::BVH4GridIntersector1Moeller
 avx2::BVH4GridIntersector1Pluecker
@@ -1938,7 +1936,6 @@ dynamic
 embree3.dll
 enable_selockmemoryprivilege
 error: more roots than expected\n
-fast
 fast_allocator_regression_test
 filter functions not supported for this geometry
 finished BVH
@@ -2361,7 +2358,6 @@ oriented_catmull_rom_curve
 oriented_disc
 oriented_hermite_curve
 oriented_linear_curve
-out of memory
 presplits
 primitiveArrayCapacity must be greater or equal to primitiveCount
 progress monitor forced termination
@@ -2580,7 +2576,6 @@ sse2::QBVH4Quad4iIntersector1Pluecker
 sse2::QBVH4Triangle4iIntersector1Pluecker
 sse3
 sse4.1
-sse4.2
 sse41
 sse42
 sse42::BVH4GridIntersector1Moeller

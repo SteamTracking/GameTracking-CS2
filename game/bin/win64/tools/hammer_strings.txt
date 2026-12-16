@@ -3386,7 +3386,6 @@ $worldspacetype
 ?extension@QGraphicsPixmapItem@@MEBA?AVQVariant@@AEBV2@@Z
 ?extension@QGraphicsTextItem@@MEBA?AVQVariant@@AEBV2@@Z
 ?fff?AVOID
-?ffffff
 ?fileName@QFileInfo@@QEBA?AVQString@@XZ
 ?filePath@QDir@@QEBA?AVQString@@AEBV2@@Z
 ?filePath@QFileInfo@@QEBA?AVQString@@XZ

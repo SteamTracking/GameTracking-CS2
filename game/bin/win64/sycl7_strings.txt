@@ -6504,7 +6504,6 @@ int64_base_atomics
 int64_extended_atomics
 invalid map<K, T> key
 invalid spec constant size
-invalid stoi argument
 invalid stol argument
 isEsimdImage
 is_inorder
@@ -6776,7 +6775,6 @@ spir64_gen
 spir64_x86_64
 src_memory_ptr
 stdout.log
-stoi argument out of range
 stol argument out of range
 strchr
 strcmp

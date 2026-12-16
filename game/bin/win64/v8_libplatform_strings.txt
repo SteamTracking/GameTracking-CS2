@@ -92,7 +92,6 @@
 .?AVbad_weak_ptr@std@@
 .?AVcodecvt_base@std@@
 .?AVexception@stdext@@
-.?AVinvalid_argument@std@@
 .?AVoverflow_error@std@@
 .?AVregex_error@std@@
 0123456789-

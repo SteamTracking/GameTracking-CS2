@@ -183,14 +183,6 @@ var PetPhotoTag;
         return strFileName.indexOf('book_') === 0;
     }
     PetPhotoTag.IsBookName = IsBookName;
-    function LibraryFolder(strPetKey) {
-        return 'pet/' + strPetKey + '/library';
-    }
-    PetPhotoTag.LibraryFolder = LibraryFolder;
-    function BookFolder(strPetKey) {
-        return 'pet/' + strPetKey + '/book';
-    }
-    PetPhotoTag.BookFolder = BookFolder;
     function PhotoUrl(strPetKey, strFileName) {
         return 'file://{pet}/' + strPetKey + (IsBookName(strFileName) ? '/book/' : '/library/') + strFileName;
     }

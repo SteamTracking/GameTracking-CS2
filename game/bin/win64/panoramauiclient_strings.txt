@@ -1599,8 +1599,6 @@ WindowOffScreen
 WindowOnScreen
 WindowShown
 Wrapper
-WriteCompositionLayerJPEG
-WriteCompositionLayerPNG
 XInputPad
 Y_txt
 [object@%p]

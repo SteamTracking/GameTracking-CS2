@@ -422,7 +422,6 @@ delaunayHull: Removing dangling face %d [%d,%d,%d].
 end_as_info
 end_group
 erodeWalkableArea: Out of memory 'dist / relX / relY' (%d).
-fast
 flow_map
 forever
 game/

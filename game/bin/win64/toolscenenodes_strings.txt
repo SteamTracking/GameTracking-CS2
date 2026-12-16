@@ -9009,7 +9009,6 @@ otherRevInfoFormat
 othername
 othername error
 othername:<unsupported>
-out of memory
 outTangent
 outTangentType
 outputFormat

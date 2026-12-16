@@ -140,7 +140,6 @@
 .?AVdevice_error@_V1@sycl@@
 .?AVexception@_V1@sycl@@
 .?AVfeature_not_supported@_V1@sycl@@
-.?AVinvalid_argument@std@@
 .?AVinvalid_parameter_error@_V1@sycl@@
 .?AVnd_range_error@_V1@sycl@@
 .?AVruntime_error@_V1@sycl@@

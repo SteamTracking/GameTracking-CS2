@@ -333,6 +333,10 @@
 		{
 			EnforceValidManifestResourcePaths "1"
 		}
+        ShaderCompiler
+        {
+            Compression             3
+        }
 		MeshCompiler
 		{
 			PerDrawCullingData      "1"

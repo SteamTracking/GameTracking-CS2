@@ -218,12 +218,39 @@
 	brightness: .2;
 }
 
+.mainmenu-xpshop-itemtile .mainmenu-xpshop-itemtile__tags
+{
+	height: 100%;
+	width: height-percentage( 100% );
+	transform: rotateZ(-90deg);
+	z-index: 5;
+}
+
 .mainmenu-xpshop-itemtile .xpshop__item-tile__new-tag
+{
+	vertical-align: top;
+	horizontal-align: center;
+	transform: none;
+}
+
+.mainmenu-xpshop-itemtile .mainmenu-xpshop-itemtile__new-tag
 {
 	visibility: collapse;
 }
 
-.new.mainmenu-xpshop-itemtile .xpshop__item-tile__new-tag
+.tag-new.mainmenu-xpshop-itemtile .mainmenu-xpshop-itemtile__new-tag
+{
+	visibility: visible;
+}
+
+.mainmenu-xpshop-itemtile .mainmenu-xpshop-itemtile__limited-tag
+{
+	visibility: collapse;
+	font-size: 14px;
+	background-color: gradient( linear, 0% 0%, 100% 0%, from( #34a083 ), to( #2a816e ) );
+}
+
+.tag-limited.mainmenu-xpshop-itemtile .mainmenu-xpshop-itemtile__limited-tag
 {
 	visibility: visible;
 }

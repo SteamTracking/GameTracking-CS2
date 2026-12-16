@@ -1088,7 +1088,6 @@ e:%d, %g deg
 elephant
 enable_collision
 excludes
-fast
 ff9966;">Can <b>Not</b> Collide: same body</div><span>Both shapes belong to the same body %d <i>%s</i>. Do not collide.</span>
 ff9966;">Can <b>Not</b> Collide: same shape</div>
 ffffcc

@@ -146,13 +146,10 @@ $ZYX
 9:59:59.99,
 9@D19
 <invalid interface>
-?333333
 ?@@@@@@@@@@@@@@@@
-?ffffff
 @?fff?H
 @BRA
 @RBAl
-@ffffff
 A frame threaded decoder did not free the frame on failure. This is a bug, please report it.\n
 A hardware frames or device context is required for hardware accelerated decoding.\n
 A non-NULL packet sent after an EOF.\n
@@ -2494,7 +2491,6 @@ extradata is too small\n
 extradata too small.\n
 faan
 faani
-fast
 fast integer
 fast integer (experimental / for debugging)
 fastint

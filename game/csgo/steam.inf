@@ -1,9 +1,9 @@
-ClientVersion=2000952
-ServerVersion=2000952
-PatchVersion=1.42.0.1
+ClientVersion=2000954
+ServerVersion=2000954
+PatchVersion=1.42.0.2
 ProductName=cs2
 appID=730
 ServerAppID=2347773
-SourceRevision=11314713
-VersionDate=Dec 07 2026
-VersionTime=13:47:54
+SourceRevision=11344699
+VersionDate=Dec 15 2026
+VersionTime=14:04:04

@@ -5537,7 +5537,6 @@ otherRevInfoFormat
 othername
 othername error
 othername:<unsupported>
-out of memory
 override_reconstruction_type
 p is not prime
 p not prime

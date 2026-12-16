@@ -222,7 +222,6 @@ content\
 curvature
 debuglos
 disablevis
-fast
 glview
 hintType
 level_geo.gl

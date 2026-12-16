@@ -1,75 +1,75 @@
 Content Manifest for Depot 2347773 
 
-Manifest ID / date     : 3928186611856118819 / 12/07/2026 21:57:17 
+Manifest ID / date     : 1437290436937770657 / 12/15/2026 22:14:01 
 Total number of files  : 81 
-Total number of chunks : 1889 
-Total bytes on disk    : 1952944166 
-Total bytes compressed : 1247314832 
+Total number of chunks : 1891 
+Total bytes on disk    : 1954529014 
+Total bytes compressed : 1247882784 
 
 
           Size Chunks File SHA                                 Flags Name
         155548      1 17bbe7faccf14a0b22497a6d34df9776c6567d61     0 game\bin\linuxsteamrt64\cs2
          84104      1 17f3c133b5c62e6e2bbb0280e038912414412579     0 game\bin\linuxsteamrt64\fltlnx64.flt
-      15431576     15 6a1c14947a9dedf1949c4c8fb2fc933ab3138f8a     0 game\bin\linuxsteamrt64\libanimationsystem.so
+      15431576     15 5a8df0f1cb433cb8d41113d313389551999ae61c     0 game\bin\linuxsteamrt64\libanimationsystem.so
        3678216      4 68f95c77a3ab19b380f142ab7e6ccb543af9d37c     0 game\bin\linuxsteamrt64\libavcodec.so.58
         888848      1 bcfdd74b8bc4268cc6af190a10c8d64d27b71bc9     0 game\bin\linuxsteamrt64\libavformat.so.58
         129496      1 4895da33d08a56dfb48daa79a3bcee9f9c361649     0 game\bin\linuxsteamrt64\libavresample.so.4
         712672      1 451e7c11727fefe58f2cca8fc0e0cd0bc562f43e     0 game\bin\linuxsteamrt64\libavutil.so.56
        1596148      2 b96dfdf2fe9a36436fd4f04ca78e292982ea15b1     0 game\bin\linuxsteamrt64\libcairo.so
-      11044736     11 b331c20afbb1c85b801cbbeda6b03a57e1afb907     0 game\bin\linuxsteamrt64\libengine2.so
-       3108744      3 b66fbdcc12b01ba9248a40996f2206a69db4f16d     0 game\bin\linuxsteamrt64\libfilesystem_stdio.so
+      11045760     11 b90d26dca14550af9c30751570494c28e50b4a2e     0 game\bin\linuxsteamrt64\libengine2.so
+       3108744      3 d18d485e4efbdf134fb626bc6382ce1787f3d248     0 game\bin\linuxsteamrt64\libfilesystem_stdio.so
        1304272      2 0af1352041c54e16129773dc8d038872f9f839be     0 game\bin\linuxsteamrt64\libfontconfig.so.1
        3930056      4 0b64e7c4eab1a6313867cb39c0fafbeb026aac7f     0 game\bin\linuxsteamrt64\libfreetype.so.6
-        513732      1 d676bd2e7e3b43fdca99f457396cfff7aa84d294     0 game\bin\linuxsteamrt64\libinputsystem.so
-        648856      1 eea9c803774a530a92c88ab964ffc555e18c9093     0 game\bin\linuxsteamrt64\liblocalize.so
-       1796256      2 944fdfae789bb0d23a934a9bbd395ef2805a7e9c     0 game\bin\linuxsteamrt64\libmaterialsystem2.so
-       2011620      2 19e7adc6a08ba09d1a038491c530a5099114a6e2     0 game\bin\linuxsteamrt64\libmeshsystem.so
+        513732      1 491576d2e59e7dda67d3b060189604f4bfd0a205     0 game\bin\linuxsteamrt64\libinputsystem.so
+        648856      1 8543e4f6605a6f40092edd1be3ec98098d841b91     0 game\bin\linuxsteamrt64\liblocalize.so
+       1929152      2 d4e6ca33c9ea6e6d66f7670467a60ac5a7af623b     0 game\bin\linuxsteamrt64\libmaterialsystem2.so
+       2011620      2 f0327c9b4fdac134df745071dae36a51e7f3473e     0 game\bin\linuxsteamrt64\libmeshsystem.so
        1051154      2 312f15ffc6ca79979618858b7e371c056b5b74b2     0 game\bin\linuxsteamrt64\libmpg123.so.0
-       4823572      5 8fa9fed86f770808df371506c35a21b2fd047748     0 game\bin\linuxsteamrt64\libnetworksystem.so
+       4825076      5 ba49894d68132901711b3a5a98f6f29fc71a3b2b     0 game\bin\linuxsteamrt64\libnetworksystem.so
          35112      1 5f38ba115a525c4dee3dea7d9625a2164b84d457     0 game\bin\linuxsteamrt64\libogg.so.0
        1278424      2 e99953922de86b898b2f0c9abc38ae24c6aea2b4     0 game\bin\linuxsteamrt64\libpango-1.0.so.0
         442632      1 9e20da60c2343c610624175113428f4089236585     0 game\bin\linuxsteamrt64\libpangoft2-1.0.so.0
-       7026128      7 2b3e8e25a14a5cd0d5dab454c450807e2e0bdc31     0 game\bin\linuxsteamrt64\libpanorama.so
-       4871320      5 40dfdb2164d7b8ddfc755cd05e37bce6b8a5ec61     0 game\bin\linuxsteamrt64\libpanoramauiclient.so
-       3202820      4 de87614654672d68a35fdc978f2047ed220005b1     0 game\bin\linuxsteamrt64\libpanorama_text_pango.so
-       8604728      9 e2ee2d875dc8084fc6e45a36287e6ad5f577f8d0     0 game\bin\linuxsteamrt64\libparticles.so
+       7026128      7 4d624a6f53f6d7b83f4dc54197c153bfd48c8e1c     0 game\bin\linuxsteamrt64\libpanorama.so
+       4869528      5 4a53299f4f86f1e87aa7c7c8e3b5cba2efe8e033     0 game\bin\linuxsteamrt64\libpanoramauiclient.so
+       3202820      4 766d1096c19d046942a18ece8c6a06de584343ac     0 game\bin\linuxsteamrt64\libpanorama_text_pango.so
+       8604728      9 a2255488589f9e1fee279045395129aa1f80a24b     0 game\bin\linuxsteamrt64\libparticles.so
       40786720     40 850311e7b530d04bcfbdee1e3e7d026a7791098d     0 game\bin\linuxsteamrt64\libphonon.so
-       2358716      3 e19272fa0ef8da117b471e10885a7b83e7307ddd     0 game\bin\linuxsteamrt64\libpulse_system.so
-       3679424      4 1337e8fc95969c88eb5a103a115fbbbf54a35516     0 game\bin\linuxsteamrt64\librendersystemempty.so
-       9199516     10 f69900b5aaab74ec503fbb96cef57e50f686e501     0 game\bin\linuxsteamrt64\librendersystemvulkan.so
-        800200      1 1c71493a8d9db0cdda1380f1bbbf50e1654df060     0 game\bin\linuxsteamrt64\libresourcesystem.so
-       3936600      4 e748fcb1764ab1fc887d66b671c518b0375e7a70     0 game\bin\linuxsteamrt64\libscenefilecache.so
-      10777468     11 b3b5b79f5f3ab90a01c20f4d4ff2ce4158965c7b     0 game\bin\linuxsteamrt64\libscenesystem.so
-        713948      1 094bc32942d7cdeaef80c71fd7a4e22da387748a     0 game\bin\linuxsteamrt64\libschemasystem.so
+       2358716      3 104e072e05e5f69dec7169ac3d4f46ec6f918e28     0 game\bin\linuxsteamrt64\libpulse_system.so
+       3680000      4 5048483c775f9478cdc79c40aa82e2d59ffff9b4     0 game\bin\linuxsteamrt64\librendersystemempty.so
+       9200156     10 d30a5ad07902cc452e876f498247543af6c2509d     0 game\bin\linuxsteamrt64\librendersystemvulkan.so
+        800200      1 8250c26a836a9d9ed2c917b06a23fc3e1f8a955b     0 game\bin\linuxsteamrt64\libresourcesystem.so
+       3936600      4 3ab9c0761bfe00f87857be5d93f14fffdc438ff0     0 game\bin\linuxsteamrt64\libscenefilecache.so
+      10777468     11 d5881e0617b50d4446b412caf634a7c9148ebe5b     0 game\bin\linuxsteamrt64\libscenesystem.so
+        713948      1 2ff8d53fe175b502e30773a5a7e521b32b1ae0af     0 game\bin\linuxsteamrt64\libschemasystem.so
        3229400      4 0558f1091e79b187e42491955cf362112598cff5     0 game\bin\linuxsteamrt64\libSDL3.so.0
-       7955316      8 dc295e53b1eda99f16509baec9f0d30adba3a67c     0 game\bin\linuxsteamrt64\libsoundsystem.so
-       4764548      5 245417b15d9d9cf4a737449d468f09dad69b4aa2     0 game\bin\linuxsteamrt64\libsteamaudio.so
+       7955316      8 454378cc54548cf3147af4ed4f447083d34b9acf     0 game\bin\linuxsteamrt64\libsoundsystem.so
+       4764548      5 958d6b8c067b7e86c20e8814730846ccf00fc7a8     0 game\bin\linuxsteamrt64\libsteamaudio.so
        5700658      6 8721e595067b25c3188f32a1cc06ecb36088bc70     0 game\bin\linuxsteamrt64\libsteamnetworkingsockets.so
         381976      1 c109666c839a433b5ff8f635ad173cde77bdcdb6     0 game\bin\linuxsteamrt64\libsteam_api.so
         555448      1 a1191c624317a97fbf634aa13990bc12abd45179     0 game\bin\linuxsteamrt64\libswscale.so.5
-       5028764      5 42671c6ed5c2acde0b2e87c54c906162e5bdaecd     0 game\bin\linuxsteamrt64\libtier0.so
+       6475180      7 6222b2572bca9e2c2eb02fc10db075351c418db6     0 game\bin\linuxsteamrt64\libtier0.so
       30769216     30 a3ef228ee95892e08350e73af7a4063d24334c15     0 game\bin\linuxsteamrt64\libv8.so
-        480560      1 2228e1e607ff07937941d1d296870436bda7beeb     0 game\bin\linuxsteamrt64\libv8system.so
+        480560      1 c0ec0833eedf06b1b756bc0ee0598b3dbd2c2504     0 game\bin\linuxsteamrt64\libv8system.so
        2926872      3 e84e468c1885ff699fdda290c1aed696b2fcc6cc     0 game\bin\linuxsteamrt64\libv8_icui18n.so
        1916656      2 6c8b6b8683921ef5573a122ca0000399367ede13     0 game\bin\linuxsteamrt64\libv8_icuuc.so
         215240      1 332e13705675ab4f30280f4504d0b6d93f81ce0e     0 game\bin\linuxsteamrt64\libv8_libbase.so
        1172208      2 b22b9ba29bffe328d33c6a1790e5f2b81736bf13     0 game\bin\linuxsteamrt64\libv8_libcpp.so
         113320      1 a4144e9f7d534ba89e1b9dd47de7c636819d43e0     0 game\bin\linuxsteamrt64\libv8_libplatform.so
         110600      1 1f3829ba17a72c8c705b66d0a48bfbd60d9b9e1d     0 game\bin\linuxsteamrt64\libv8_zlib.so
-        494128      1 3969c85ddea583785d6cb2d820242d02675b2b63     0 game\bin\linuxsteamrt64\libvconcomm.so
+        494128      1 b91e09f235f1948c6b03248dbe641a549ce2b284     0 game\bin\linuxsteamrt64\libvconcomm.so
        7032600      7 f892d251c04221fc7e54c32c379a368b8f041bee     0 game\bin\linuxsteamrt64\libvideo.so
         183104      1 236012fc609253612d606f5670749387d751a6eb     0 game\bin\linuxsteamrt64\libvorbis.so.0
         690400      1 b5d3043cadc61cd22fa21ee22eae3546cc7f621b     0 game\bin\linuxsteamrt64\libvorbisenc.so.2
          35360      1 3c4c4fc86877c37c8f637ceae9c91795adfd23d4     0 game\bin\linuxsteamrt64\libvorbisfile.so.3
-       5739752      6 9fa1b0ce32cf3b268d4e0afa0aadf19ba372e42b     0 game\bin\linuxsteamrt64\libvphysics2.so
+       5739752      6 3e9441c9b2765d33b9b0f41b1c5231d054fee282     0 game\bin\linuxsteamrt64\libvphysics2.so
        3205768      4 7ee108b86e414426587fcf8d64e037c7f3f78544     0 game\bin\linuxsteamrt64\libvpx.so.6
-       1296400      2 edc5a944de39c30ed936dbaae11d6415e3ca20ea     0 game\bin\linuxsteamrt64\libvscript.so
-       4561380      5 c420f72ee7ba3f42da580e1043efbc718eaa2ed1     0 game\bin\linuxsteamrt64\libworldrenderer.so
+       1296400      2 89d5e406516c38c665fb3cde69ecaa995b060f5f     0 game\bin\linuxsteamrt64\libvscript.so
+       4561380      5 5fde89a1a245d139a2c5ec0ae551f55b0a14404d     0 game\bin\linuxsteamrt64\libworldrenderer.so
           3822      1 956919b920713ce452f46c20cf8643674f7543f7     0 game\cs2.sh
-      73967288     71 47db856bddc686664383aa454ec30cc76c32e5ab     0 game\csgo\bin\linuxsteamrt64\libclient.so
-       3176892      4 4c2b2e8ebf03fd2f0e09f10e49d8365df26ffb46     0 game\csgo\bin\linuxsteamrt64\libhost.so
-       3764196      4 8fe046fdaf73267906b3fcb8dee737722c49c582     0 game\csgo\bin\linuxsteamrt64\libmatchmaking.so
-      41630264     40 ae225a64650bd2f328311e11bf961b8a0aaa44fa     0 game\csgo\bin\linuxsteamrt64\libserver.so
+      73970808     71 506b778d758e7041b47954d2c0a7e8fa06153646     0 game\csgo\bin\linuxsteamrt64\libclient.so
+       3176892      4 ba77d1a77479f2ee27e76ec8278b1b0fae0b1448     0 game\csgo\bin\linuxsteamrt64\libhost.so
+       3764196      4 9b9fd950b7ac162191ab03f4c9318ea07fee5dc6     0 game\csgo\bin\linuxsteamrt64\libmatchmaking.so
+      41630328     40 6cd4d749165979084a82275b994ecb71e2b9d2c0     0 game\csgo\bin\linuxsteamrt64\libserver.so
      105039795    103 c0a2726c8c1c73762f578a7d2e91a95f58678a98     0 game\csgo_community_addons\de_debris\de_debris_000.vpk
      107269718    105 a9a2829dbecedc64146410548e6cab7dc749c14c     0 game\csgo_community_addons\de_debris\de_debris_001.vpk
      106054491    102 bcdcf8908307380cbe3e9b17a66c50af6775eaf7     0 game\csgo_community_addons\de_debris\de_debris_002.vpk

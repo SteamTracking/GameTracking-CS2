@@ -56,7 +56,7 @@ var PetPhotoLibrary;
     function LoadFromDisk(strPetKey) {
         _m_strPetKey = strPetKey;
         const aFiles = (strPetKey === '') ? [] :
-            GameInterfaceAPI.FindFiles(PetPhotoTag.LibraryFolder(strPetKey) + '/*' + PetPhotoTag.EXT, 'USRLOCAL');
+            GameInterfaceAPI.ListPetLibraryPhotos(strPetKey);
         aFiles.sort();
         aFiles.reverse();
         _m_aFiles = aFiles;
@@ -93,8 +93,8 @@ var PetPhotoLibrary;
     }
     function ShowViewer(strFileName) {
         const elMenu = UiToolkitAPI.ShowCustomLayoutContextMenuParameters('id-photo-library-list', '', 'file://{resources}/layout/context_menus/context_menu_photo_viewer.xml', 'src=' + PetPhotoTag.PhotoUrl(_m_strPetKey, strFileName) +
-            '&' + 'path=' + PetPhotoTag.LibraryFolder(_m_strPetKey) + '/' + strFileName +
-            '&' + 'pathid=USRLOCAL');
+            '&' + 'petkey=' + _m_strPetKey +
+            '&' + 'filename=' + strFileName);
         elMenu.AddClass('ContextMenu_NoArrow');
     }
     PetPhotoLibrary.ShowViewer = ShowViewer;

@@ -1,60 +1,59 @@
 Content Manifest for Depot 2347771 
 
-Manifest ID / date     : 2136505413518053377 / 12/07/2026 21:57:06 
-Total number of files  : 130 
-Total number of chunks : 2571 
-Total bytes on disk    : 2630240935 
-Total bytes compressed : 1800802912 
+Manifest ID / date     : 8287649012558413801 / 12/15/2026 22:13:51 
+Total number of files  : 128 
+Total number of chunks : 2569 
+Total bytes on disk    : 2629840695 
+Total bytes compressed : 1800885984 
 
 
           Size Chunks File SHA                                 Flags Name
         181608      1 0bc12517a8ee4173867d54081a6d26527ab62672     0 game\bin\win64\amd_ags_x64.dll
-       9328792      9 5e814bc8137c026ccfe230fc6e95c76b390120b1     0 game\bin\win64\animationsystem.dll
-      48620696     48 a3e778a9a6eb57597261f966c213b530294b0954     0 game\bin\win64\assetpreview.dll
+       9328792      9 3b3409f0d0f110d59ef255b6ad6b1e9388721e9e     0 game\bin\win64\animationsystem.dll
+      48620696     48 ffc488b1344170797363b3854c27abb60aa9a571     0 game\bin\win64\assetpreview.dll
         754024      1 84aaa5491087ffb7aa5453f48bdf3a837839f770     0 game\bin\win64\ati_compress_wrapper.dll
-        167576      1 4d37682282df9b7d307698d51adce738b17ddc20     0 game\bin\win64\bugreporter_filequeue.dll
+        167576      1 03f072aae7f33e5b1d4286d578cc4e2e7efdee18     0 game\bin\win64\bugreporter_filequeue.dll
        1271960      2 5bc505278185a2d0a3569e9a6caf8ab0b944be5f     0 game\bin\win64\cairo.dll
        2968216      3 168ab24ab9cbadae46aab568eda0729688915c75     0 game\bin\win64\cs2.exe
        4346120      5 612e6f443d927330b9b8ac13cc4a2a6b959cee48     0 game\bin\win64\d3dcompiler_47.dll
-       1558912      2 4ef5d229709e40f3f84e46c3a28341eadbd1a044     0 game\bin\win64\dbghelp.dll
       21996904     21 bc499749a83cd7cd52673ecaa1c74760a20ba714     0 game\bin\win64\embree3.dll
-       7457432      8 615e30c4b1021c68d8fb9f16ee519b78a14ec3d8     0 game\bin\win64\engine2.dll
-       2260120      3 a5732f3634c09729429e6ffcbf9979a8db00fd0b     0 game\bin\win64\filesystem_stdio.dll
+       7457944      8 e578b4b15351eca8666d083663245b3e9b742c37     0 game\bin\win64\engine2.dll
+       2260120      3 b49374787c0ad52b2e258d42a9ba29d1fdb3c885     0 game\bin\win64\filesystem_stdio.dll
           2373      1 58812342d882cc4b5cb2469606929aa413e0ca16     0 game\bin\win64\foreign.signatures
        5736000      6 7d1f621599d315bbda1c7d2129b689a999a20bd8     0 game\bin\win64\gfsdk_aftermath_lib.x64.dll
-        755864      1 5eeee92f58656655b1d1df7b60c343763b3633ed     0 game\bin\win64\helpsystem.dll
-        248472      1 3091aa5ea281e9df97a34fd790fb2a7bdfab8391     0 game\bin\win64\imemanager.dll
-        302232      1 2658c701219731bd36aee00f8597794e20ecdbed     0 game\bin\win64\inputsystem.dll
+        755864      1 015e76f959e8c20260d913aa08784b3b0e64acdd     0 game\bin\win64\helpsystem.dll
+        248472      1 a84f32292351b9d880c803b17d34b53334bbd091     0 game\bin\win64\imemanager.dll
+        302232      1 5284b60f229d1f716fcb2514f6d9300c2bb6df91     0 game\bin\win64\inputsystem.dll
        6627176      7 49b2ad8a4e67451776d9c4e62c7aaf62a51e9735     0 game\bin\win64\libavcodec-58.dll
        1847656      2 612200abbd317ae2c2173e52248cb5bcdcf6a9a1     0 game\bin\win64\libavformat-58.dll
         756584      1 8949c887bd27fe265d1b4df08eb2d86cc74695a5     0 game\bin\win64\libavresample-4.dll
        1572712      2 ad6e28014dedf231a8fb8a290c9b840c53812d72     0 game\bin\win64\libavutil-56.dll
        9950568     10 76a59506aa2c0665d3c1ef6b6b7e94e468803eea     0 game\bin\win64\libfbxsdk_2020_3_1.dll
-        492904      1 e9484f578c843b9cc4461ed1694e4135b94c2c27     0 game\bin\win64\libfontconfig-1.dll
+        492696      1 71b57dbc5b016d70234ad9c369ff679b545e4436     0 game\bin\win64\libfontconfig-1.dll
        1069928      2 e16c701af4b9b8fbb88129dec66a371762f7e6b6     0 game\bin\win64\libfreetype-6.dll
-       1549160      2 621a4ed4981da70243398263ee59c974db8f080b     0 game\bin\win64\libglib-2.0-0.dll
-        100712      1 a7d7bcfda8481ac5e5ff19dfed4da4bfc7f12917     0 game\bin\win64\libgmodule-2.0-0.dll
-        334696      1 59a0af193639db6cba978482d1802346ea3cd196     0 game\bin\win64\libgobject-2.0-0.dll
-         94568      1 c98a1eafa31dced7457600270c3271ba9ea60650     0 game\bin\win64\libgthread-2.0-0.dll
-        352192      1 4e64337033f6a7db7d0355c6a2b54c0cbc037e3c     0 game\bin\win64\libmpg123-0.dll
+       1548952      2 c86b0e2c0b4c62bf99c8839d695ef6330c46fb0f     0 game\bin\win64\libglib-2.0-0.dll
+        100504      1 6d44c0db99393d3075310b93140e4fc42aed3d10     0 game\bin\win64\libgmodule-2.0-0.dll
+        334488      1 833a7efc887b77e150530ab6a7293d0e691fff87     0 game\bin\win64\libgobject-2.0-0.dll
+         94360      1 fe52f4b88f86c231b345ddf3282ee215daf66b8f     0 game\bin\win64\libgthread-2.0-0.dll
+        351984      1 9efb48d579d228c028a784d3772854c13ce7c1d1     0 game\bin\win64\libmpg123-0.dll
         400744      1 a4a6273b4de588fa2302d45bcc994fecfb6c5fea     0 game\bin\win64\libpango-1.0-0.dll
         389992      1 a3d673d56314c10a6b742e88b4261dc9df857269     0 game\bin\win64\libpangoft2-1.0-0.dll
        1283432      2 9867b4ab6b1a430242eae51aa2b1700a1ace4a2e     0 game\bin\win64\libswscale-5.dll
-        382104      1 081a38791c7da76a88d1d91671878e9533f9d32f     0 game\bin\win64\localize.dll
-       1429144      2 f5284479bf2006f00c47c380baae22826f66d070     0 game\bin\win64\materialsystem2.dll
-       1664664      2 7f0ae8be20e742a104986a28ef5d2981c579fc69     0 game\bin\win64\meshsystem.dll
-       1314968      2 df0b78517dbfaf98539178b67773acf159efb402     0 game\bin\win64\navsystem.dll
-       2819224      3 d526b5893e143eaaea0b90f97d7cfdab99f3c073     0 game\bin\win64\networksystem.dll
-        147608      1 e39bb6bdc3b7b9050f1b15647f76245a3a10cb15     0 game\bin\win64\p4lib.dll
-       6108824      6 736897009819d11f6825a772715c405e5c02a2f0     0 game\bin\win64\panorama.dll
-       2746520      3 7d5f212d4bc2dc62ab95f573bb8947b380e95a87     0 game\bin\win64\panoramauiclient.dll
-       2997912      3 2f48b4665c6e8ce7b8309df26a8e67c675bdd3aa     0 game\bin\win64\panorama_text_pango.dll
-       6459544      7 9f1c8de85cf52105d98e7c2e331b7f090d0df09e     0 game\bin\win64\particles.dll
+        382104      1 f30832a6349b28749521ac556d49bde43785b559     0 game\bin\win64\localize.dll
+       1560216      2 57e6fc04798a70da2c4535462aba1e31ff5bad78     0 game\bin\win64\materialsystem2.dll
+       1664664      2 59dfdbb2b3f8a048e746627434b17292334bf3b4     0 game\bin\win64\meshsystem.dll
+       1314968      2 5dd5c626cc623095a36079bc2b796245650b9f3d     0 game\bin\win64\navsystem.dll
+       2820248      3 2edb53c4bad34a9578745cfd5660e182b3873278     0 game\bin\win64\networksystem.dll
+        147608      1 6e824749057299de4133e45b6052c2358d35f66d     0 game\bin\win64\p4lib.dll
+       6108824      6 64a8afbecbc8c9bab4904e7367041682642d4fdf     0 game\bin\win64\panorama.dll
+       2743960      3 72a3cc77ece1d61cc41caee60f70b77588f9d968     0 game\bin\win64\panoramauiclient.dll
+       2997912      3 d08ced35c7f342032f364984766fc6c1e2ceb658     0 game\bin\win64\panorama_text_pango.dll
+       6459544      7 2b17ba620e482425e5cf58c3c76c430cdea173a6     0 game\bin\win64\particles.dll
       53322904     53 19e9e40c9a4780b26353e1a4d78f2a4f61ff8f3c     0 game\bin\win64\phonon.dll
         567656      1 79759ec5c92853b73627da14e5e70f6c6c580a78     0 game\bin\win64\phonon4.dll
-      13950616     14 c780a0d92a9ee1f54766819083595e07314adc35     0 game\bin\win64\physicsbuilder.dll
-       1522840      2 a616378c5852d93272e0ab75e87ef6d87614872b     0 game\bin\win64\propertyeditor.dll
-       2032792      2 5efa6984b8f1b04b0555ddeec80eddb5ae337534     0 game\bin\win64\pulse_system.dll
+      13950616     14 5d3963521f3eec06cbe4b7d4a569a83440f6fe61     0 game\bin\win64\physicsbuilder.dll
+       1522840      2 2bf2f6a17bc789c9b410b169b2a4fc42fc312e23     0 game\bin\win64\propertyeditor.dll
+       2032280      2 63c819ad09330154c7b62f7e087d223a0245568b     0 game\bin\win64\pulse_system.dll
         131432      1 3177661f6e066460f2c859d2d5453323b68d6eda     0 game\bin\win64\Qt5Concurrent.dll
        6288744      6 5f5173c825810bbd849e32b5e6e2cb32f6c456d2     0 game\bin\win64\Qt5Core.dll
        7007080      7 08882a63e4c0962b33376da66224655f2b1d5e06     0 game\bin\win64\Qt5Gui.dll
@@ -67,53 +66,52 @@ Total bytes compressed : 1800802912
        1616384      2 f5dc8fe31229639bd3fe28b52249af29722e0301     0 game\bin\win64\qt5_plugins\platforms\qwindows.dll
         231424      1 8fc6fa3f8cda0ffc55725d817c782115322cd574     0 game\bin\win64\qt5_plugins\styles\qwindowsvistastyle.dll
         828928      1 bbb2cff7f465f33d68bb00cb32c4ca897334cc94     0 game\bin\win64\qtadvanceddocking-qt5.dll
-       4546200      5 67ed49a8589df029ba7eefe4173d310c86947cc4     0 game\bin\win64\rendersystemdx11.dll
-       1774744      2 aabbb03083fba6f20e48ecd5d01ff79e9b855b74     0 game\bin\win64\rendersystemempty.dll
-       6249624      7 b0cedac8a031bfa29b8b81e45efd631d4d118f2c     0 game\bin\win64\rendersystemvulkan.dll
-      56358040     54 cc5e442cfed3dbcf774b094d4c8e7463aabbaf60     0 game\bin\win64\resourcecompiler.dll
-        532632      1 de8b06c275fa3184aa58112b682f886b558ffb31     0 game\bin\win64\resourcesystem.dll
-       1297048      2 0d6a13766b6982eb3a693148b849c98fa1e475b7     0 game\bin\win64\scenefilecache.dll
-       7094936      7 aba392190414122d2d23547544c76ff0357760c6     0 game\bin\win64\scenesystem.dll
-        445592      1 110cfb62c84d470495fb501fb44d8d181143f153     0 game\bin\win64\schemasystem.dll
+       4545688      5 ee423bc60c72b830c8b735a2ffcce2385d008081     0 game\bin\win64\rendersystemdx11.dll
+       1774744      2 dcf94510a079b2ec3d7063de280d07b8dded0348     0 game\bin\win64\rendersystemempty.dll
+       6249624      7 135856fda952e020e93b5b21b096596306b3a304     0 game\bin\win64\rendersystemvulkan.dll
+      56358552     54 dec624aeb6ab890bbf43d1e5ffc74fcbf206237b     0 game\bin\win64\resourcecompiler.dll
+        532632      1 b3b42b25e5ae1f0b4e33be025ce01f49fc6a6c41     0 game\bin\win64\resourcesystem.dll
+       1297048      2 7553ab2d9b06540983d64601ab6d204470f08932     0 game\bin\win64\scenefilecache.dll
+       7094424      7 e07b7c6c5af1905ca6b0f3948e0e8850d4349ffb     0 game\bin\win64\scenesystem.dll
+        445592      1 bf45e054c34bfb4fc37c28095ece69c0cb4bcb8c     0 game\bin\win64\schemasystem.dll
        2891928      3 2455bae3c453025d4d481afebdc517ac9e3f3659     0 game\bin\win64\SDL3.dll
-       5839000      6 58718b91186a52e1e254bdf21da667357ff5be19     0 game\bin\win64\soundsystem.dll
-       3545752      4 46b6f0ba7242bf5a965321f1ba12a4824f873dd0     0 game\bin\win64\steamaudio.dll
+       5839000      6 f60ce2a4e0c936ecd80c9d5e1e102613be4752b7     0 game\bin\win64\soundsystem.dll
+       3545752      4 c70e31aee2ba1a81a2e7605c99a90f768429622e     0 game\bin\win64\steamaudio.dll
        4304536      5 a293182dd1ef2c6a832c496a8629999a175115ef     0 game\bin\win64\steamnetworkingsockets.dll
         317080      1 a9fd85dbfdcee3209768facb284b8788df41c3d3     0 game\bin\win64\steam_api64.dll
-        887448      1 d7b5f0df089ee6f7a55f92eb3992492661a13ea0     0 game\bin\win64\subtools\convarhelper_subtool.dll
-        227992      1 0b8dad57a949820a3241e20f81279f8141f22136     0 game\bin\win64\subtools\dashboard_subtool.dll
-        364184      1 e80218c823a9e27e2c2f90948cfd33fcde11fce7     0 game\bin\win64\subtools\netgraph_subtool.dll
-        418968      1 47244d35e2f45a1f1d626b8650384bc49680afbb     0 game\bin\win64\subtools\soundviewer_subtool.dll
-        338584      1 1e33ee819053ae4ec64d0cce5cb829fbbfbde7fc     0 game\bin\win64\subtools\vprof_subtool.dll
-        149264      1 4b46db2a99a47ff6a6ee376f4d79f5298bff28a2     0 game\bin\win64\symsrv.dll
+        887448      1 44e078f5547d81e89675404c68fc7f119d2ab026     0 game\bin\win64\subtools\convarhelper_subtool.dll
+        227992      1 bb6a0d8d87fdf03097d5239001fc883e095b3bde     0 game\bin\win64\subtools\dashboard_subtool.dll
+        364184      1 d404e52d932793e03b7a140d7210b4348b9d3754     0 game\bin\win64\subtools\netgraph_subtool.dll
+        418968      1 e179c5cc074a371277c78e89a04a0c59c45410dd     0 game\bin\win64\subtools\soundviewer_subtool.dll
+        338584      1 a1fa7ac9659f51938b5f93ab341538d21a4c67f5     0 game\bin\win64\subtools\vprof_subtool.dll
           1473      1 a2f63b30356a09266d8e598c4a4949ad00733230     0 game\bin\win64\system.signatures
-       3979416      4 ecd34f0da7327fbb0f2c220b37604467e5a0cd7e     0 game\bin\win64\tier0.dll
-      13708952     14 646216b9f8dc5ed158a3dd0cda0eb25cacd80974     0 game\bin\win64\toolframework2.dll
+       5157528      5 92d00ab7c223d14a032c3e5b7f4de183a5424d6e     0 game\bin\win64\tier0.dll
+      13708952     14 f2c99d8afe901024078f5c7dfcebe72a1ca36f90     0 game\bin\win64\toolframework2.dll
       50473832     49 29b8401736bcbb130ad79cde21b1cb70c4fefabf     0 game\bin\win64\v8.dll
-        233624      1 727dc5f33608d9cae9dfa5fd5f370f2495e480af     0 game\bin\win64\v8system.dll
+        233624      1 9b5175f24d13a1aaaf2da758af026f3ca814560a     0 game\bin\win64\v8system.dll
        3937128      4 3a8e40f31868314b88d6514cd096dd0908f24a1b     0 game\bin\win64\v8_icui18n.dll
        2849640      3 95d6436822bcf47bb4315c0c20d69775662163b6     0 game\bin\win64\v8_icuuc.dll
        1637736      2 8402ca7e7ffb4c8db27c05c7d7c3d10c224a0750     0 game\bin\win64\v8_libbase.dll
        1455464      2 9beacc20acdc683129c258a97432e6beb8701d71     0 game\bin\win64\v8_libplatform.dll
         844136      1 97b323fba40640622eb756c42206dc088474b21a     0 game\bin\win64\v8_zlib.dll
-        194200      1 c18822be7f3267f25385b70ee844b30354b07e65     0 game\bin\win64\valve_avi.dll
-      11384472     12 5c74a759f0542edfe02ee9e2678b6098feca0d7a     0 game\bin\win64\valve_webm.dll
-        177304      1 dbce8036387fe11e6579b6c68e20c72b00144c60     0 game\bin\win64\valve_wmf.dll
-        259736      1 1b199e8ea7ce112cefb699f0e1c464c4b165eeb1     0 game\bin\win64\vconcomm.dll
-       5104280      5 b6a23810bd5f8dc9f806a3d3859f1c3d91916b1b     0 game\bin\win64\vconsole2.exe
-       1327256      2 cd7996bbd12dcf444b7bf3784f11bd9e3c105c82     0 game\bin\win64\vfx_dx11.dll
+        194200      1 acb73165a1b132ed7d2870a8881014cefe762337     0 game\bin\win64\valve_avi.dll
+      11384472     12 185f291c482c693476540c807852893237cd6827     0 game\bin\win64\valve_webm.dll
+        177304      1 50d3710b0956f0a691abf666604fe9cd2112b84d     0 game\bin\win64\valve_wmf.dll
+        259736      1 da2f8cdcd47dd0e6396aac8549f414d7505ea406     0 game\bin\win64\vconcomm.dll
+       5104280      5 00682dc862752f82494835faa1716b858f429f55     0 game\bin\win64\vconsole2.exe
+       1327256      2 7cf548f5bd9a07846ab728196a8f44cd15122783     0 game\bin\win64\vfx_dx11.dll
        4610448      5 6e02ca508c3fcbd7972475e7b1530d0a2dfa12c3     0 game\bin\win64\video64.dll
-       1855640      2 c3a0ba85b25ab8b17f91e9845e8de14a3b9073b4     0 game\bin\win64\visbuilder.dll
-       4829848      5 3532af879959a97ff7d0daefdb446ccf039ffe7e     0 game\bin\win64\vphysics2.dll
-       1352856      2 ad6998b72d044315b3dca51dac073b1c59b425bc     0 game\bin\win64\vscript.dll
-       2029720      2 9aed05e82e51a315da9ccc1e3226f366512554b2     0 game\bin\win64\worldrenderer.dll
+       1855640      2 98b806cb292feaea61138dd05ee7c5d1e7a9e756     0 game\bin\win64\visbuilder.dll
+       4829848      5 b646543dfa6769d1d2bec30b85b0ce541042d735     0 game\bin\win64\vphysics2.dll
+       1352856      2 91f395bcf6d8501087801c12b3b2599ea9ab669e     0 game\bin\win64\vscript.dll
+       2029720      2 5f37c61b9981b37dab7c5e2b95a6db02d6cd706a     0 game\bin\win64\worldrenderer.dll
        3185298      4 10bea5cfe6883540880c748e9506a04ad11e53ca     0 game\core\shaders_pc_000.vpk
          25563      1 72204b8136ab7b8df21a52fb0b8b674f8c578b06     0 game\core\shaders_pc_dir.vpk
        1728360      2 4e48ff45949c7f3cd8fd8ab5b7514ae27f44e53a     0 game\csgo\bin\legacy\csgo_legacy_app.exe
-      39173784     38 0dc859e2be31f8831b2a6d27eae84a4f2a169a5b     0 game\csgo\bin\win64\client.dll
-       1388184      2 3a8fefd07d668327019e6b1c368503560b520a71     0 game\csgo\bin\win64\host.dll
-       1888920      2 8c92ab5b0546d2ca4923b01936342a2dac096501     0 game\csgo\bin\win64\matchmaking.dll
-      34572952     33 35f3f8279e5acf814a4a19b3e7e545878eec30c8     0 game\csgo\bin\win64\server.dll
+      39175832     38 949d1c56eb54b6fb73268c0331873364bfd8718f     0 game\csgo\bin\win64\client.dll
+       1388184      2 d5cda3ba3fdf34eaf3461c9b18158c7b57f8c966     0 game\csgo\bin\win64\host.dll
+       1888920      2 ed7f89c75cb1aa5139cadf89d62db248e3e4af1e     0 game\csgo\bin\win64\matchmaking.dll
+      34572952     33 f571428108a4ae8890ee51965cbae85aa2180287     0 game\csgo\bin\win64\server.dll
      107051403    109 db91bdd5d007829ee1970f003136b5e6b4a738eb     0 game\csgo\shaders_pc_000.vpk
      136077566    130 a61c09b08f0719d5018914765955ec26a3a664cf     0 game\csgo\shaders_pc_001.vpk
      207470863    198 db913f5529a3e3e1d400f2fff64165df420fcd70     0 game\csgo\shaders_pc_002.vpk

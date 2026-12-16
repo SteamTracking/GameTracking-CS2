@@ -543,7 +543,7 @@ $key:FloatBitmap_t
 (unknown bone)
 (unnamed)
 (vdata subclass of %s)
-*** CVfx::StartupSanityCheck(7445): Programmer Error! The order of VfxVariableSourceType_t does not match s_shaderVariableSource!\n
+*** CVfx::StartupSanityCheck(7556): Programmer Error! The order of VfxVariableSourceType_t does not match s_shaderVariableSource!\n
 *** Error adding variable to array!\n
 *** Error masking unused parts! Equal sign not found after token "%s"! (line %d)\n
 *** Error! Multiple dynamic combos are putting the same constant (%s) in different descriptor sets. This won't work correctly.\n
@@ -551,10 +551,10 @@ $key:FloatBitmap_t
 *** Error! Multiple dynamic combos are putting the same sampler state (%s) in different bindless sampler indices. This won't work correctly.\n
 *** Error! Multiple dynamic combos are putting the same texure (%s) in different descriptor set slots. This won't work correctly.\n
 *** Problem remapping texture reference!\n
-*** VfxPopulateSourceCache(1209): Error opening file "%s"!\n\n
-*** VfxPopulateSourceCache(1217): Error opening file "%s"!\n\n
-*** VfxReadAndPrepForCrc(1369): Source cache incomplete, file "%s" missing!\n\n
-*** VfxReadAndPrepForCrc(1381): Error masking unused parts for "%s"!\n\n
+*** VfxPopulateSourceCache(1210): Error opening file "%s"!\n\n
+*** VfxPopulateSourceCache(1218): Error opening file "%s"!\n\n
+*** VfxReadAndPrepForCrc(1370): Source cache incomplete, file "%s" missing!\n\n
+*** VfxReadAndPrepForCrc(1382): Error masking unused parts for "%s"!\n\n
 *** error when packing 'rgb+a', bad sequence %s encountered for image '%s' after all rgba frames packed!\n
 *** error when packing 'rgb+a', bad sequence %s encountered for image '%s'!\n
 *** line %d: Bad command "%s"!\n
@@ -9020,7 +9020,7 @@ $key:FloatBitmap_t
 /vpk.privatekey.vdf
 /vpk.publickey.vdf
 0123456789)"
-09:29:58
+16:46:36
 1:1: Tokens : ( PLUS | MINUS | MUL | DIV | COMMA | LPAREN | RPAREN | EQUALS | PERCENT | INT | FLOAT | ID | ML_COMMENT | SL_COMMENT | NL | WS );
 1:1: Tokens : ( T__18 | T__19 | T__20 | T__21 | T__22 | T__23 | T__24 | T__25 | T__26 | T__27 | T__28 | T__29 | T__30 | T__31 | T__32 | T__33 | T__34 | T__35 | T__36 | T__37 | T__38 | T__39 | T__40 | T__41 | BOOLLITERAL | ID | INTEGERLITERAL | HEXINTEGERLITERAL | FLOATLITERAL | COMMENT | WS );
 241:1: FLOAT : ( ( MINUS )? ( DIGIT )+ '.' ( DIGIT )* ( EXP )? ( FLOATSUFFIX )? | ( MINUS )? ( DIGIT )+ ( EXP )? ( FLOATSUFFIX )? | ( MINUS )? '.' ( DIGIT )+ ( EXP )? ( FLOATSUFFIX )? );
@@ -10009,10 +10009,10 @@ CVClothProxyMeshOptions
 CVDataCustomNode_Example
 CVDataEditorNode
 CVMixEffectPreset
-CVfx::CreateFromVcs(8164): Error opening file %s\n
-CVfx::CreateFromVcs(8197): VCS3 %s Load Failure: %s\n
-CVfx::CreateFromVcs(8210): VCS3 %s Load Failure: %s\n
-CVfx::CreateFromVcs(8239): VCS %s Unserialize hit EOF\n
+CVfx::CreateFromVcs(8275): Error opening file %s\n
+CVfx::CreateFromVcs(8308): VCS3 %s Load Failure: %s\n
+CVfx::CreateFromVcs(8321): VCS3 %s Load Failure: %s\n
+CVfx::CreateFromVcs(8350): VCS %s Unserialize hit EOF\n
 CVfx::ParseResourceFileHeader
 CVisibilityMeshMerger::MergeMeshes(), C:\buildworker\csgo_rel_win64\build\src\utils\resourcecompiler\mapbuilder\visdrivenclustering.cpp:639
 CVoiceContainerRandomSampler: Loaded %d grains into table Total of %lld samples, %f MB.\n
@@ -13711,7 +13711,7 @@ VertexUVPosNormalAndTangent_t
 Vertical Speed
 Vfx file "%s" has both compute shader and other shaders. Compute shaders must be the only shader type in a vfx file.\n
 VfxComboType_t
-VfxDynamicShaderCompile(), C:\buildworker\csgo_rel_win64\build\src\vfx\vfx_common.cpp:8821
+VfxDynamicShaderCompile(), C:\buildworker\csgo_rel_win64\build\src\vfx\vfx_common.cpp:8932
 VfxLoadShaderSource(16): Cannot use absolute paths for shader includes. Found %s\n
 VfxLoadShaderSource(77): Cannot read file "%s"\n
 VfxLoadShaderSource(85): Cannot find include file %s\n
@@ -13872,13 +13872,13 @@ Zero-area light
 \n*** A feature alias in %s doesn't start with "F_"! Aborting shader compile!\n\n
 \n*** A feature in %s doesn't start with "F_"! Aborting shader compile!\n\n
 \n*** A static combo in %s doesn't start with "S_"! Aborting shader compile!\n\n
-\n*** CVfx::ParseBoolFromFile(6755): Error opening file "%s"!\n\n
-\n*** CVfx::ParseCombosAndRulesFromFileHelper(6952): Error opening file "%s"!\n\n
-\n*** CVfx::ParseDescriptionFromFile(6840): Error opening file "%s"!\n\n
-\n*** CVfx::ParseFeaturesFromFile(6441): Error opening file "%s"!\n\n
-\n*** CVfx::ParseIncludeFiles(6399): Error opening include file in features list"%s"!\n\n
-\n*** CVfx::ParseModesFromFile(6249): Error opening file "%s"!\n\n
-\n*** CVfx::ParseVersionFromFile(6801): Error opening file "%s"!\n\n
+\n*** CVfx::ParseBoolFromFile(6866): Error opening file "%s"!\n\n
+\n*** CVfx::ParseCombosAndRulesFromFileHelper(7063): Error opening file "%s"!\n\n
+\n*** CVfx::ParseDescriptionFromFile(6951): Error opening file "%s"!\n\n
+\n*** CVfx::ParseFeaturesFromFile(6552): Error opening file "%s"!\n\n
+\n*** CVfx::ParseIncludeFiles(6510): Error opening include file in features list"%s"!\n\n
+\n*** CVfx::ParseModesFromFile(6360): Error opening file "%s"!\n\n
+\n*** CVfx::ParseVersionFromFile(6912): Error opening file "%s"!\n\n
 \n*** Combo "%s" in %s doesn't match a known combo source!\n\n
 \n*** Combo "%s" in %s either does not follow the 0..N format, is not a valid dynamic combo name, or doesn't match an existing feature or mode argument!\n\n
 \n*** Combo "%s" in %s has arg %s that doesn't match an existing feature!\n\n
@@ -13933,8 +13933,8 @@ Zero-area light
 \n*** Unable to parse Version in HEADER section of %s!\n\n
 \n*** Unknown rule "%s" in %s!\n\n
 \n*** Unknown text found in FEATURES section in %s: "%s"\n\n
-\n*** VfxGetCompileTargetsFromVfxFile(1484): Error opening file "%s"!\n\n
-\n*** VfxGetUsedShaderProgramsFromVfxFile(1561): Error opening file "%s"!\n\n
+\n*** VfxGetCompileTargetsFromVfxFile(1485): Error opening file "%s"!\n\n
+\n*** VfxGetUsedShaderProgramsFromVfxFile(1562): Error opening file "%s"!\n\n
 \n// HACK! Avoid cleanup\n
 \n//\n// Farfield Probe Volumes\n//\n
 \n//\n// Fog Irradiance Volume\n//\n
@@ -13951,7 +13951,7 @@ Zero-area light
 \nUnique to this file:\n
 \nVCS file format is invalid for %s\n
 \nVCS file version is %d instead of %d for %s\n
-\nVfxDynamicShaderCompile(8902): Dynamic shader compile failed for %s in "%s"!\n
+\nVfxDynamicShaderCompile(9013): Dynamic shader compile failed for %s in "%s"!\n
 \nWrite %s Failed!\n
 \n\n ******   LIGHTMAP PACKER ERROR   ******* \n\n Failed to pack charts - please specify a higher resolution lightmap \n\n ******   LIGHTMAP PACKER ERROR   ******* \n\n
 \n\n... Building '%s'\n
@@ -16041,6 +16041,7 @@ nParentIdx != NM_INVALID_INDEX
 nPriority
 nServerLOD
 nX=%? nY=%?
+nXAO
 name_delta
 namespace
 navProperty_
@@ -16197,7 +16198,7 @@ pathing_visibility_threshold
 pathingcoeffs
 pathingeq
 pathingmixlevel
-pc64 Nov 11 2026 09:30:19
+pc64 Dec 14 2026 16:46:29
 perchannel
 permissive_panorama_compiles
 permitrepeats

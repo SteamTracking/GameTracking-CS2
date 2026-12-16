@@ -2318,7 +2318,6 @@ element
 error.vpcf
 exp2
 expression_type
-fast
 features
 field_name
 flDegrees
