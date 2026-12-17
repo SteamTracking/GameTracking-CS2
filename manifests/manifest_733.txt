@@ -1,6 +1,6 @@
 Content Manifest for Depot 733 
 
-Manifest ID / date     : 497118595149980591 / 12/15/2026 22:12:02 
+Manifest ID / date     : 6864999742722785386 / 12/17/2026 01:22:27 
 Total number of files  : 1 
 Total number of chunks : 1 
 Total bytes on disk    : 8 
@@ -8,4 +8,4 @@ Total bytes compressed : 64
 
 
           Size Chunks File SHA                                 Flags Name
-             8      1 665e27df117b3f4caeacf27f5a84eb7b8a0cd64c     0 game\bin\content_built_from_cl.txt
+             8      1 1a794bd578f9fab9e6d0265be0b43976b6b7a75a     0 game\bin\content_built_from_cl.txt

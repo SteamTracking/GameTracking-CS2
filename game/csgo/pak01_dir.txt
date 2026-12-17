@@ -92744,7 +92744,7 @@ scripts/hud_textures.txt CRC:0019d1828d size:2143
 scripts/instructor_lessons.txt CRC:005af49841 size:4186
 scripts/instructor_textures.txt CRC:007e07fe72 size:5540
 scripts/inventory_structure.txt CRC:00ace4d2d1 size:2696
-scripts/items/items_game.txt CRC:0064d78829 size:8836960
+scripts/items/items_game.txt CRC:001c204203 size:8836960
 scripts/light_style_event_types.vdata_c CRC:00f7e59332 size:1440
 scripts/light_styles.vdata_c CRC:00b69cba7e size:3868
 scripts/mod_lessons.txt CRC:00cb85f647 size:52786
